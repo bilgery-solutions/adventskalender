@@ -51,8 +51,8 @@ const DAYS = [
 {type:"duel",title:"Schlag den Knutschi"},
 {type:"hidden",title:"Finde die Herzen"},
 {type:"raclette",title:"Madames Raclette-Manufaktur"},
-{type:"riddles",title:"Kleine Weihnachtsrätsel",questions:[{q:"Ich falle vom Himmel und schmelze in deiner Hand.",a:"SCHNEE"},{q:"Ich brenne am Adventskranz.",a:"KERZE"},{q:"Ich stehe geschmückt im Wohnzimmer.",a:"TANNENBAUM"}]},
-{type:"gift",title:"Ein Überraschungsdate",prize:"Ein Date, das ich plane",text:"Du musst dich um nichts kümmern. Wir finden einen Termin, und ich organisiere den Rest."},
+{type:"letter",title:"Weniger, aber schöner.",text:"Meine liebe Madame,\n\nich wünsche mir, dass wir uns immer wieder ganz bewusst Zeit für schöne gemeinsame Unternehmungen nehmen. Dabei müssen wir gar nicht jedes Wochenende etwas vorhaben oder ständig etwas Neues erleben.\n\nLieber ein paar richtig schöne Erlebnisse, auf die wir uns beide freuen. Dinge, die wirklich zu uns passen, die uns guttun und an die wir uns auch später noch gerne erinnern. Nicht einfach irgendetwas unternehmen, nur damit wir etwas unternommen haben.\n\nIch freue mich darauf, solche besonderen Momente mit dir zu finden und gemeinsam zu erleben. Qualität statt Quantität – auch bei unseren Dates. ♡"},
+{type:"riddles",title:"Kleine Weihnachtsrätsel",questions:[{q:"Ich falle vom Himmel und schmelze in deiner Hand.",a:"SCHNEE"},{q:"Ich brenne am Adventskranz.",a:"KERZE"},{q:"Bei mir findet man Maria, Josef und das Jesuskind. Was bin ich?",a:"KRIPPE"}]},
 {type:"globe",title:"Unsere kleine Welt",text:"Manchmal wäre es schön, die Zeit einfach kurz anzuhalten. Nur wir zwei, ein bisschen Ruhe und ganz viel Vorfreude auf alles, was kommt. Ich freue mich auf Weihnachten mit dir, Madame."},
 {type:"catch",title:"Schneeflocken fangen"},
 {type:"letter",title:"Ich freue mich auf unsere Zukunft",text:"Bald darf ich dich meine Frau nennen. Darauf freue ich mich unglaublich. Aber eigentlich freue ich mich noch mehr auf das, was danach kommt: auf gemeinsame Entscheidungen, spontane Ausflüge, gemütliche Sonntage und die ganz normalen Tage, die unser Leben ausmachen.\n\nIch möchte nicht nur einen wunderschönen Hochzeitstag mit dir. Ich möchte ein wunderschönes Leben mit dir."},
@@ -60,7 +60,7 @@ const DAYS = [
 ];
 const YEAR=2026, PREVIEW=new URLSearchParams(location.search).get("preview")==="1", KEY="advent-2026-v1";
 const ORDER=[1,8,17,4,12,6,21,15,3,19,10,23,14,2,24,9,20,11,5,16,7,22,13,18];
-const LETTERS={2:"Z",3:"H",7:"E",9:"O",12:"T",13:"H",17:"C",19:"I"};const LETTER_DAYS=Object.keys(LETTERS).map(Number);
+const LETTERS={2:"Z",3:"H",7:"E",9:"O",12:"T",13:"H",17:"C",20:"I"};const LETTER_DAYS=Object.keys(LETTERS).map(Number);
 const $=s=>document.querySelector(s), modal=$("#modal"), content=$("#content");
 let saved={opened:[],wheel:{},completed:[],letters:{},bonus:false,best:{}}, cleanup=()=>{}, current=0;
 let unlocked=false, accessDate="";try{localStorage.removeItem("advent-2026-welcome")}catch{}
