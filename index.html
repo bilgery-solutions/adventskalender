@@ -215,6 +215,10 @@ dialog{background:var(--cream);box-shadow:0 18px 70px #18081180,0 0 0 1px #e5c68
 .revealstage{gap:20px;padding:15px 0 18px}
 .reveal-object{isolation:isolate;border-color:#c8a47a;box-shadow:0 12px 25px #73452a24}
 .reveal-object.letter{padding:0;margin:10px 0;background:linear-gradient(145deg,#fff3db,#e7cdaa);overflow:visible}
+.reveal-object.letter:before{content:none;display:none}
+.reveal-object.letter .seal{grid-area:1/1}
+.reveal-object.letter.revealing .envelope-fold{opacity:.9}
+
 .reveal-object.letter .envelope-fold{position:absolute;inset:0;border-radius:8px;overflow:hidden;background:linear-gradient(145deg,#fff9e9,#ead3b0);clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%)}
 .reveal-object.letter .envelope-fold:after{content:"";position:absolute;inset:0;background:#f9ecd4;clip-path:polygon(0 100%,50% 38%,100% 100%)}
 .reveal-object.letter .flap{border-radius:8px 8px 0 0;background:linear-gradient(170deg,#e9cfaa,#dbc29e);clip-path:polygon(0 0,100% 0,50% 70%);backface-visibility:hidden;z-index:1}
