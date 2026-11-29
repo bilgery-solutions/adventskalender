@@ -22,49 +22,364 @@ dialog{border:none;background:var(--cream);color:var(--ink);padding:0;width:min(
 .raclette-brand{font-size:10px;letter-spacing:.2em;color:#a87947;margin-top:8px}.raclette-pan{position:relative;width:min(270px,90%);height:156px;margin:12px auto 43px;background:linear-gradient(155deg,#50474b,#282126);border:4px solid #62545a;border-radius:20px;box-shadow:inset 0 0 0 3px #241c21,0 6px 12px #3a272b30;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:6px;padding:12px}.raclette-pan:after{content:"";position:absolute;top:calc(100% + 2px);left:calc(50% - 17px);width:34px;height:40px;border-radius:0 0 9px 9px;background:linear-gradient(90deg,#40353c,#6c5a5d,#40353c)}.pan-food{display:grid;place-items:center;min-width:45px;height:45px;font-size:30px;animation:coinIn .25s ease-out}.pan-empty{color:#d8bfa1;font-size:13px}.raclette-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0}.raclette-option{background:#fffaf0;color:#591e2d;border:1px solid #d5b98d;border-radius:11px;min-height:62px;padding:8px;display:grid;place-items:center;gap:3px;font-size:12px}.raclette-option span{font-size:24px}.raclette-option.chosen{background:#591e2d;color:#fff4db;border-color:#a87947}.raclette-option:disabled{opacity:.42}.raclette-steps{display:flex;justify-content:center;gap:6px;margin:14px 0}.raclette-steps i{height:5px;width:28px;border-radius:6px;background:#e4d3bf}.raclette-steps i.active{background:#ad8754}.raclette-menu{background:#fffaf0;border:1px solid #c5a36d;border-radius:12px;padding:19px 14px;margin:14px 0}.raclette-menu h3{font:26px Georgia,serif;color:#591e2d;margin:9px 0}.raclette-menu .ingredient-line{font-size:14px;color:#6b4350;line-height:1.55}.raclette-challenge{border:1px solid #d0ad76;border-radius:13px;background:linear-gradient(145deg,#773749,#451826);color:#f9e9c9;padding:20px 14px;margin:12px 0;animation:contentIn .4s ease-out}.raclette-challenge h3{font:24px Georgia,serif;margin:12px 0;color:#f9e9c9}.raclette-challenge p{color:#f3ddcb;font-size:14px}.raclette-challenge .challenge-no{color:#e5c68d;letter-spacing:.15em;font-size:10px}.raclette-challenge .rating{display:flex;justify-content:center;gap:4px;margin:12px 0}.raclette-challenge .rating button{background:transparent;color:#e5c68d;border:0;font-size:25px;padding:5px;min-width:40px;min-height:44px}.raclette-roll{animation:rollPan .55s ease-in-out}@keyframes rollPan{25%{transform:rotate(-4deg) scale(.97)}75%{transform:rotate(4deg) scale(1.02)}}.raclette-resultline{border-top:1px solid #e3c9a7;padding:10px 0;font-size:14px;display:flex;justify-content:space-between;gap:10px;text-align:left}.raclette-resultline strong{color:#a87947;white-space:nowrap}.raclette-subtitle{font:21px Georgia,serif;color:#6b3240;margin:12px 0}.raclette-sign{font:italic 16px Georgia,serif;color:#9c7355}
 
 .ski-brand{font-size:10px;letter-spacing:.18em;color:#a87947;margin:8px 0}.ski-hud{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.ski-hud div{background:#fffaf0;border:1px solid #d5b98d;border-radius:10px;padding:8px 4px;color:#805533;font-size:10px;text-transform:uppercase;letter-spacing:.06em}.ski-hud strong{display:block;color:#591e2d;font:22px Georgia,serif;letter-spacing:0;margin-top:3px}.ski-track{position:relative;width:min(100%,330px);margin:10px auto;border:1px solid #c5a36d;border-radius:14px;overflow:hidden;background:#e8f0ed}.ski-track canvas{width:100%;height:auto;display:block;touch-action:none}.ski-controls{display:flex;gap:8px;max-width:330px;margin:10px auto}.ski-controls button{flex:1;margin:0;font-size:18px;min-height:48px;touch-action:manipulation}.ski-pass{background:#fffaf0;border:1px solid #c5a36d;border-radius:13px;padding:18px;margin:16px 0;position:relative}.ski-pass:before,.ski-pass:after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:#fcf5e9;border:1px solid #c5a36d}.ski-pass:before{left:-10px}.ski-pass:after{right:-10px}.ski-pass h3{font:29px Georgia,serif;color:#591e2d;margin:9px 0}.ski-pass .ski-passline{font-size:11px;letter-spacing:.12em;color:#a87947;text-transform:uppercase}.ski-pass .ski-sign{font:italic 16px Georgia,serif;color:#9c7355}.ski-pass .ski-score{font:36px Georgia,serif;color:#a87947;margin:10px 0}
+
+.extra-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:15px 0 0}.extra-actions button{background:#ffffff0b;border:1px solid #d5b27b55;border-radius:20px;padding:8px 11px;color:#edcf98;font-size:11px;min-height:36px}.preview label{display:block;margin:6px 0 3px}.preview select{background:#fffaf0;color:#591e2d;border:1px solid #d5b98d;border-radius:8px;padding:6px;max-width:100%;font:inherit}.golden-coin{width:76px;height:76px;border-radius:50%;display:grid!important;place-items:center;background:radial-gradient(circle at 30% 25%,#fff5cd,#d6ad61 70%,#a87947);border:4px double #91632e;box-shadow:0 6px 15px #8e653746;animation:coinIn .6s ease-out}.secretletters span.collected{border:3px double #ba8c48;border-radius:50%;aspect-ratio:1;box-shadow:0 2px 6px #16030c44}.memory-icon{font-size:clamp(20px,7vw,32px)}.memory-label{display:block;font-size:clamp(8px,2.4vw,11px);color:#591e2d;max-width:100%;overflow:hidden}.board .tile{position:relative;line-height:1.05}.board .tile:has(.memory-label){display:flex;flex-direction:column;justify-content:center;gap:3px}.magazine-teasers{font:11px Georgia,serif;color:#99704f;border-top:1px solid #c5a36d;border-bottom:1px solid #c5a36d;padding:8px;text-align:center}.hotel-card,.capsule-card,.escape-card,.wedding-finale,.voucher-card{border:1px solid #c5a36d;border-radius:13px;background:#fffaf0;padding:16px;margin:12px 0}.hotel-card h3,.capsule-card h3,.escape-card h3,.wedding-finale h3{font:28px Georgia,serif;color:#591e2d;margin:9px 0}.hotel-service{display:flex;align-items:center;gap:10px;padding:12px 8px;border-bottom:1px solid #e3c9a7;text-align:left;color:#591e2d;font-size:14px}.hotel-service input{width:20px;min-height:20px;accent-color:#591e2d;flex:none}.hotel-price{display:flex;justify-content:space-between;margin:16px 0;color:#805533}.capsule-card textarea{display:block;width:100%;min-height:78px;background:#fff8ed;border:1px solid #c5a36d;border-radius:9px;padding:10px;font:16px/1.5 inherit;font-family:inherit;color:#591e2d;resize:vertical;margin:5px 0 15px}.capsule-card label{display:block;text-align:left;font-size:14px;color:#6b4350;line-height:1.45}.escape-keys{display:flex;justify-content:center;gap:8px;margin:16px 0}.escape-keys span{border:1px solid #c5a36d;border-radius:9px;background:#f1e2cd;color:#591e2d;width:50px;height:52px;display:grid;place-items:center;font:26px Georgia,serif}.escape-keys span.found{background:#e5c68d}.escape-symbols{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}.escape-symbols button{margin:0;font-size:22px;padding:10px 0}.winter-art{position:relative;border-radius:13px;overflow:hidden;background:#5a3445;aspect-ratio:1/1.12;margin:13px 0}.winter-art svg{display:block;width:100%;height:100%}.winter-object{position:absolute;transform:translate(-50%,-50%);background:transparent;border:0;padding:0;width:33px;height:33px;display:grid;place-items:center;font-size:16px;filter:saturate(.6);touch-action:manipulation}.winter-object.found{border:1px solid #e5c68d;border-radius:50%;background:#fff7d488;filter:none;opacity:1}.find-list{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}.find-list span{font-size:11px;padding:5px 7px;background:#efe2d3;border-radius:7px;color:#805533}.find-list .found{background:#dce7d6;text-decoration:line-through;color:#386548}.wedding-finale{background:linear-gradient(145deg,#773749,#451826);color:#f9e9c9}.wedding-finale h3,.wedding-finale p{color:#f9e9c9}.wedding-finale .gameprogress,.wedding-count,.wedding-rings{color:#e5c68d}.wedding-rings{font:60px Georgia,serif;letter-spacing:-.27em;padding-right:.27em;animation:coinIn .7s ease-out}.wedding-count{font:35px Georgia,serif}.voucher-card{text-align:left}.voucher-card h3{font:22px Georgia,serif;margin:3px 0;color:#591e2d}.voucher-card .note{margin:5px 0}.voucher-card.redeemed{opacity:.7}.quiz-reveal{background:#591e2d;border-radius:10px;padding:12px;margin:12px 0;text-align:left;color:#e5c68d}.quiz-reveal p{color:#fff4db;margin:4px 0}.quiz-option.right{background:#e5eddf;color:#315d42}.quiz-option.wrong{background:#f4dfdf;border-color:#b77c7c}.quiz-score{font:40px Georgia,serif;color:#a87947}
 </style>
 </head>
 <body><div class="snow" aria-hidden="true" id="snow"></div>
 <section class="gate" id="gate" aria-labelledby="gateTitle"><div class="gate-inner"><div class="gate-emblem" aria-hidden="true">♡</div><div class="eyebrow">Eine kleine Überraschung</div><h2 id="gateTitle">Für wen ist dieser<br>Adventskalender?</h2><p>Nur ein Mensch kennt die richtige Antwort.</p><form id="gateForm"><input id="gateAnswer" type="password" placeholder="Deine Antwort" aria-label="Deine Antwort" autocomplete="off" autocapitalize="off" spellcheck="false" required><button class="primary" type="submit">Hereinspaziert ✧</button><div class="gate-message" id="gateMessage" role="status" aria-live="polite"></div></form><div class="gate-signature">MIT GANZ VIEL LIEBE</div></div></section>
-<main id="calendar" hidden><div id="preview" class="preview" hidden>Vorschau · alle Türchen offen · kein Fortschritt gespeichert</div>
+<main id="calendar" hidden><div id="preview" class="preview" hidden>Vorschau · kein Fortschritt gespeichert <label for="previewDay">Testdatum</label><select id="previewDay"><option value="all">Alle Türchen</option><option value="0">Vor Advent</option></select></div>
 <header><div class="ornament" aria-hidden="true">· ✧ ·</div><div class="eyebrow">Advent · 2026</div><h1>24 kleine Momente<br><em>für uns.</em></h1><p>Ein bisschen Magie, ein bisschen Spiel<br>und ganz viel Liebe.</p><p class="welcome">Schön, dass du da bist, Madame.</p></header>
 <div class="status"><span id="status"></span><div class="track"><span id="progress"></span></div></div><div class="doors" id="doors" aria-label="Adventskalender"></div>
-<section class="secretpanel" id="secretPanel" hidden aria-label="Geheime Überraschung"></section><div class="footer"><b>♡</b>Mit ganz viel Liebe. Dein Knutschi.</div></main>
+<div class="extra-actions"><button type="button" id="voucherButton">♡ Meine Gutscheine</button><button type="button" id="soundButton" aria-pressed="false">Ton aus</button><button type="button" id="musicButton" aria-pressed="false">Musik aus</button></div><section class="secretpanel" id="secretPanel" hidden aria-label="Geheime Überraschung"></section><div class="footer"><b>♡</b>Mit ganz viel Liebe. Dein Knutschi.</div></main>
 <dialog id="modal" aria-labelledby="doorTitle"><div class="sheet"><button class="close" id="close" aria-label="Schließen">×</button><div class="daylabel" id="daylabel"></div><h2 id="doorTitle"></h2><div id="content"></div></div></dialog>
 <script>
 // INHALTE: Hier die Entwürfe personalisieren. Keine privaten Daten im öffentlichen Repo.
 // photo, audio, video und link sind optional; nur öffentlich teilbare URLs verwenden.
 const DAYS = [
-{type:"letter",title:"Nur für Dich",text:"Meine liebe Madame,\n\nbevor der Dezember wieder viel zu schnell vorbeizieht, möchte ich dir jeden Tag ein kleines Stück Zeit schenken. Zeit zum Lachen, zum Spielen und zum Träumen. Und manchmal einfach einen Moment, in dem du weißt: Ich denke an dich.\n\nIch freue mich auf diese Weihnachtszeit mit dir. Viel Spaß beim Entdecken, mein Schatz."},
-{type:"puzzle",title:"Ein kleines Winterpuzzle",photo:"",text:"Ein Stückchen nach dem anderen ergibt etwas Schönes. Genau wie viele kleine gemeinsame Momente."},
-{type:"word",title:"Couple Wordle",word:"VFTT",hint:"Vier Buchstaben. Ein kleiner Insider von uns."},
-{type:"friday",title:"Unser perfekter Freitag",steps:[{label:"Morgens",icon:"☕",question:"Wie beginnt unser perfekter Freitag?",options:["Madame steht um fünf Uhr auf.","Knutschi schickt den Coffee in the Making.","Heute gibt es keinen Kaffee."],correct:1},{label:"Mittags",icon:"✧",question:"Was steht mittags an?",options:["Madame puzzelt den ganzen Nachmittag","Knutschi und Madame laufen einen Marathon.","Madame macht einen Weihnachtsputz."],correct:0},{label:"Abends",icon:"♡",question:"Was ist der perfekte Abschluss?",options:["Eine Portion trockener Reis.","Jeder isst für sich.","Gemeinsames Burgeressen"],correct:2}]},
-{"type":"letter","title":"Unsere Samstage","text":"Meine liebe Madame,\n\nich liebe diese Samstage mit dir. Wenn kein Wecker klingelt, wir gemütlich ausschlafen und morgens ohne Kater und mit dem schönen Gefühl aufwachen, dass der ganze Tag noch vor uns liegt.\n\nIn Ruhe einen Kaffee trinken, ein bisschen überlegen, was wir heute Schönes unternehmen könnten, und einfach mal Zeit füreinander haben. Ohne Stress und ohne das Gefühl, irgendetwas erledigen zu müssen.\n\nNach einer anstrengenden Woche sind genau das die Tage, die mir besonders guttun. Etwas erleben und trotzdem zur Ruhe kommen. Gemeinsam die Akkus wieder aufladen.\n\nIch wünsche mir noch ganz viele solcher Samstage mit dir. Und heute haben wir wieder einen davon. ♡"},
-{type:"magazine",title:"Das Madame-Magazin",pages:[{tag:"TITELSTORY",headline:"Madame – Frau des Jahres 2026",body:"Die Redaktion ist sich einig: Der Titel geht dieses Jahr an Madame. Die Konkurrenz hatte von Anfang an schlechte Karten. Ihr größter Fan und zugleich Herausgeber dieses Magazins ist natürlich Knutschi."},{tag:"EXKLUSIV · LIFESTYLE",headline:"Coffee in the Making",body:"Die Redaktion untersucht ein kleines Morgenritual mit großer Wirkung. Ein Kaffee ist ein Kaffee. Aber ein Coffee in the Making von Knutschi ist eben ein Coffee in the Making von Knutschi."},{tag:"KULINARIK",headline:"Burger statt großer Worte",body:"Die Redaktion empfiehlt für die perfekte Date-Night: einen leckeren Burger, gute Gesellschaft und möglichst viel Zeit zu zweit. Die Testredaktion steht für weitere Untersuchungen bereit."},{tag:"INTERVIEW",headline:"Ein Gespräch mit dem Herausgeber",body:"Was wünschen Sie Madame für diesen Dezember? — Viele schöne kleine Momente, wenig Stress und ganz viel Zeit mit mir.\n\nUnd was ist Ihr größter Wunsch? — Dass wir noch sehr viele Weihnachten gemeinsam verbringen."}]},
-{type:"memory",title:"Unser Memory",photos:[]},
-{type:"letter",title:"Das Wichtigste.",text:"Es gibt Dinge, die ich im Alltag vielleicht zu selten sage. Ich freue mich, dass ich mit dir lachen, Pläne schmieden und einfach ich selbst sein kann. Du bist mir unglaublich wichtig."},
-{type:"quiz",title:"Wer von uns beiden?",questions:[{q:"Wer braucht morgens länger, bis er richtig wach ist?",a:["Ich","Du","Beide"]},{q:"Wer würde eher spontan einen Urlaub buchen?",a:["Ich","Du","Beide"]},{q:"Wer sucht länger aus, was wir heute essen?",a:["Ich","Du","Beide"]},{q:"Wer ist der größere Weihnachtsfan?",a:["Ich","Du","Beide"]}]},
-{type:"gift",title:"Ein Abend nur für dich",prize:"Dein Verwöhnabend",text:"Du darfst abschalten. Ich kümmere mich um den Rest. Den Termin suchen wir gemeinsam aus."},
-{type:"letter",title:"Ein Brief aus der Zukunft",text:"11. Dezember 2039\n\nDraußen ist es kalt. Drinnen brennen die Kerzen, und unsere Kinder freuen sich schon riesig auf Weihnachten. Wir erzählen ihnen Geschichten aus der Zeit, als wir noch auf unsere Hochzeit gewartet haben. Vielleicht lachen wir darüber, wie viele Pläne wir damals hatten und wie anders manche Dinge gekommen sind.\n\nWenn die Kinder abends im Bett sind und endlich ein bisschen Ruhe einkehrt, sitzen wir noch gemütlich zusammen. Vielleicht sind wir müde vom Familienalltag, aber glücklich über das kleine gemeinsame Leben, das wir uns aufgebaut haben.\n\nIch hoffe, wir sitzen dann immer noch genauso gern nebeneinander wie heute. Und dass wir nie vergessen, wie besonders es ist, einander zu haben."},
-{type:"safe",title:"Der kleine Tresor",code:"2412",hint:"Heiligabend als vierstelliger Code: Tag und Monat.",text:"Du hast den Tresor geöffnet! Darin liegt ein kleines Versprechen: Wir nehmen uns auch im Weihnachtsstress Zeit füreinander."},
-{type:"timeline",title:"Was ist uns am wichtigsten?",items:["Heiligabend","Silvester","Friendsmas","1. Advent"]},
-{type:"scratch",title:"Das goldene Rubbellos",prize:"Ich liebe dich über alles Madame und freue mich auf unsere gemeinsame Zukunft.",text:"Rubbel die goldene Fläche frei."},
-{type:"wheel",title:"Das Date-Glücksrad",prizes:["Kinoabend","Winterspaziergang","Frühstücksdate","Spieleabend","Gemeinsam kochen","Wellnessabend"]},
-{type:"duel",title:"Schlag den Knutschi"},
-{type:"hidden",title:"Finde die Herzen"},
-{type:"raclette",title:"Madames Raclette-Manufaktur"},
-{type:"letter",title:"Weniger, aber schöner.",text:"Meine liebe Madame,\n\nich wünsche mir, dass wir uns immer wieder ganz bewusst Zeit für schöne gemeinsame Unternehmungen nehmen. Dabei müssen wir gar nicht jedes Wochenende etwas vorhaben oder ständig etwas Neues erleben.\n\nLieber ein paar richtig schöne Erlebnisse, auf die wir uns beide freuen. Dinge, die wirklich zu uns passen, die uns guttun und an die wir uns auch später noch gerne erinnern. Nicht einfach irgendetwas unternehmen, nur damit wir etwas unternommen haben.\n\nIch freue mich darauf, solche besonderen Momente mit dir zu finden und gemeinsam zu erleben. Qualität statt Quantität – auch bei unseren Dates. ♡"},
-{type:"riddles",title:"Kleine Weihnachtsrätsel",questions:[{q:"Ich falle vom Himmel und schmelze in deiner Hand.",a:"SCHNEE"},{q:"Ich brenne am Adventskranz.",a:"KERZE"},{q:"Bei mir findet man Maria, Josef und das Jesuskind. Was bin ich?",a:"KRIPPE"}]},
-{type:"ski",title:"Madame auf der Piste"},
-{type:"catch",title:"Schneeflocken fangen"},
-{type:"letter",title:"Ich freue mich auf unsere Zukunft",text:"Bald darf ich dich meine Frau nennen. Darauf freue ich mich unglaublich. Aber eigentlich freue ich mich noch mehr auf das, was danach kommt: auf gemeinsame Entscheidungen, spontane Ausflüge, gemütliche Sonntage und die ganz normalen Tage, die unser Leben ausmachen.\n\nIch möchte nicht nur einen wunderschönen Hochzeitstag mit dir. Ich möchte ein wunderschönes Leben mit dir."},
-{type:"gift",title:"Frohe Weihnachten, mein Schatz",prize:"Zeit für uns",video:"",text:"Frohe Weihnachten, meine Madame.\n\nIch hoffe, der Kalender hat dir in diesem Dezember viele kleine schöne Momente beschert. Das Schönste an Weihnachten ist für mich, dass wir es zusammen verbringen können. Und ich freue mich auf das nächste Kapitel, das vor uns liegt.\n\nIch liebe dich."}
+  {
+    "type": "letter",
+    "title": "Nur für Dich",
+    "text": "Meine liebe Madame,\n\nbevor der Dezember wieder viel zu schnell vorbeizieht, möchte ich dir jeden Tag ein kleines Stück Zeit schenken. Zeit zum Lachen, zum Spielen und zum Träumen. Und manchmal einfach einen Moment, in dem du weißt: Ich denke an dich.\n\nIch freue mich auf diese Weihnachtszeit mit dir. Viel Spaß beim Entdecken, mein Schatz."
+  },
+  {
+    "type": "puzzle",
+    "title": "Ein kleines Winterpuzzle",
+    "photo": "",
+    "text": "Ein Stückchen nach dem anderen ergibt etwas Schönes. Genau wie viele kleine gemeinsame Momente."
+  },
+  {
+    "type": "word",
+    "title": "Couple Wordle",
+    "word": "VFTT",
+    "hint": "Vier Buchstaben. Ein kleiner Insider von uns."
+  },
+  {
+    "type": "friday",
+    "title": "Unser perfekter Freitag",
+    "steps": [
+      {
+        "label": "Morgens",
+        "icon": "☕",
+        "question": "Wie beginnt unser perfekter Freitag?",
+        "options": [
+          "Madame steht um fünf Uhr auf.",
+          "Knutschi schickt den Coffee in the Making.",
+          "Heute gibt es keinen Kaffee."
+        ],
+        "correct": 1
+      },
+      {
+        "label": "Mittags",
+        "icon": "✧",
+        "question": "Was steht mittags an?",
+        "options": [
+          "Madame puzzelt den ganzen Nachmittag",
+          "Knutschi und Madame laufen einen Marathon.",
+          "Madame macht einen Weihnachtsputz."
+        ],
+        "correct": 0
+      },
+      {
+        "label": "Abends",
+        "icon": "♡",
+        "question": "Was ist der perfekte Abschluss?",
+        "options": [
+          "Eine Portion trockener Reis.",
+          "Jeder isst für sich.",
+          "Gemeinsames Burgeressen"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "type": "letter",
+    "title": "Unsere Samstage",
+    "text": "Meine liebe Madame,\n\nich liebe diese Samstage mit dir. Wenn kein Wecker klingelt, wir gemütlich ausschlafen und morgens ohne Kater und mit dem schönen Gefühl aufwachen, dass der ganze Tag noch vor uns liegt.\n\nIn Ruhe einen Kaffee trinken, ein bisschen überlegen, was wir heute Schönes unternehmen könnten, und einfach mal Zeit füreinander haben. Ohne Stress und ohne das Gefühl, irgendetwas erledigen zu müssen.\n\nNach einer anstrengenden Woche sind genau das die Tage, die mir besonders guttun. Etwas erleben und trotzdem zur Ruhe kommen. Gemeinsam die Akkus wieder aufladen.\n\nIch wünsche mir noch ganz viele solcher Samstage mit dir. Und heute haben wir wieder einen davon. ♡"
+  },
+  {
+    "type": "magazine",
+    "title": "Das Madame-Magazin",
+    "pages": [
+      {
+        "tag": "TITELSTORY",
+        "headline": "Madame – Frau des Jahres 2026",
+        "body": "Die Redaktion ist sich einig: Der Titel geht dieses Jahr an Madame. Die Konkurrenz hatte von Anfang an schlechte Karten. Ihr größter Fan und zugleich Herausgeber dieses Magazins ist natürlich Knutschi."
+      },
+      {
+        "tag": "EXKLUSIV · LIFESTYLE",
+        "headline": "Coffee in the Making",
+        "body": "Die Redaktion untersucht ein kleines Morgenritual mit großer Wirkung. Ein Kaffee ist ein Kaffee. Aber ein Coffee in the Making von Knutschi ist eben ein Coffee in the Making von Knutschi."
+      },
+      {
+        "tag": "KULINARIK",
+        "headline": "Burger statt großer Worte",
+        "body": "Die Redaktion empfiehlt für die perfekte Date-Night: einen leckeren Burger, gute Gesellschaft und möglichst viel Zeit zu zweit. Die Testredaktion steht für weitere Untersuchungen bereit."
+      },
+      {
+        "tag": "INTERVIEW",
+        "headline": "Ein Gespräch mit dem Herausgeber",
+        "body": "Was wünschen Sie Madame für diesen Dezember? — Viele schöne kleine Momente, wenig Stress und ganz viel Zeit mit mir.\n\nUnd was ist Ihr größter Wunsch? — Dass wir noch sehr viele Weihnachten gemeinsam verbringen."
+      },
+      {
+        "tag": "INVESTIGATIV · PUZZLE",
+        "headline": "Nur noch ein Teil!",
+        "body": "Die Redaktion untersucht das Phänomen Puzzle-Nachmittag. Bekannt ist: Madame puzzelt den ganzen Nachmittag. Ungeklärt bleibt die Frage, wie oft „nur noch ein Teil“ gesagt werden darf. Die Redaktion empfiehlt Knutschi, Kaffee und gute Gesellschaft bereitzuhalten."
+      },
+      {
+        "tag": "REISE · WINTER",
+        "headline": "Madame erobert die Alpen",
+        "body": "Exklusiv: Weihnachten und Silvester werden in Ischgl verbracht. Auf dem Programm stehen gemeinsame Abfahrten, Hüttenpausen und viele schöne Momente im Schnee. Das Team Madame & Knutschi freut sich auf den Start."
+      },
+      {
+        "tag": "REDAKTION · AUGENZWINKERN",
+        "headline": "Der Madame-Index",
+        "body": "Kaffee-Ritual: unverzichtbar.\nPuzzle-Motivation: außerordentlich.\nBurger-Freitag: sehr empfehlenswert.\nVorfreude auf unsere Hochzeit: nicht messbar.\n\nEine absolut nicht repräsentative Erhebung unter einem sehr verliebten Herausgeber."
+      },
+      {
+        "tag": "LESERBRIEF · KNUTSCHI",
+        "headline": "Liebe Frau des Jahres,",
+        "body": "Danke für all die kleinen Dinge, die unseren Alltag so schön machen. Ich wünsche dir einen wunderbaren Nikolaus und freue mich auf alles, was wir diesen Dezember noch erleben.\n\nDein Knutschi. ♡"
+      }
+    ]
+  },
+  {
+    "type": "memory",
+    "title": "Unser Insider-Memory",
+    "photos": [],
+    "pairs": [
+      [
+        "☕",
+        "Coffee"
+      ],
+      [
+        "🧩",
+        "Puzzle"
+      ],
+      [
+        "🍔",
+        "Burger"
+      ],
+      [
+        "⛷",
+        "Ischgl"
+      ],
+      [
+        "🧀",
+        "Raclette"
+      ],
+      [
+        "💍",
+        "Hochzeit"
+      ]
+    ]
+  },
+  {
+    "type": "letter",
+    "title": "Das Wichtigste.",
+    "text": "Es gibt Dinge, die ich im Alltag vielleicht zu selten sage. Ich freue mich, dass ich mit dir lachen, Pläne schmieden und einfach ich selbst sein kann. Du bist mir unglaublich wichtig."
+  },
+  {
+    "type": "matchquiz",
+    "title": "Wie gut kennt Madame ihren Knutschi?",
+    "questions": [
+      {
+        "q": "Wie sieht für Knutschi ein richtig schöner Samstag aus?",
+        "a": [
+          "Ausschlafen, ohne Kater, Zeit zu zweit",
+          "Um sechs Uhr aufstehen und alles erledigen",
+          "Den ganzen Tag getrennte Pläne"
+        ],
+        "correct": 0,
+        "why": "Unsere entspannten Samstage sind Gold wert."
+      },
+      {
+        "q": "Was gehört zu einem perfekten Freitagmorgen?",
+        "a": [
+          "Ein Marathon",
+          "Coffee in the Making",
+          "Kein Kaffee"
+        ],
+        "correct": 1,
+        "why": "Ein kleines Ritual für Madame."
+      },
+      {
+        "q": "Was ist mir bei gemeinsamen Unternehmungen wichtiger?",
+        "a": [
+          "Möglichst viele Termine",
+          "Dass wir etwas besonders Schönes erleben, das zu uns passt",
+          "Dass wir immer etwas Neues machen"
+        ],
+        "correct": 1,
+        "why": "Qualität statt Quantität."
+      },
+      {
+        "q": "Was steht bei unserem Weihnachtsurlaub an?",
+        "a": [
+          "Städtetrip",
+          "Strandurlaub",
+          "Skifahren in Ischgl"
+        ],
+        "correct": 2,
+        "why": "Ich freue mich auf unsere gemeinsame Zeit im Schnee."
+      },
+      {
+        "q": "Welcher Abend gehört zu unserem perfekten Freitag?",
+        "a": [
+          "Gemeinsames Burgeressen",
+          "Jeder isst für sich",
+          "Ein Abend im Büro"
+        ],
+        "correct": 0,
+        "why": "Burger und Madame – eine gute Kombination."
+      },
+      {
+        "q": "Auf welches große gemeinsame Kapitel freue ich mich?",
+        "a": [
+          "Unsere Hochzeit",
+          "Einen neuen Fernseher",
+          "Einen Puzzle-Wettbewerb"
+        ],
+        "correct": 0,
+        "why": "Und noch viel mehr auf all die Tage danach."
+      },
+      {
+        "q": "Was ist an einem schönen Wochenende am wichtigsten?",
+        "a": [
+          "Ein vollgepackter Kalender",
+          "Möglichst viele Fotos",
+          "Dass wir Zeit füreinander haben"
+        ],
+        "correct": 2,
+        "why": "Du und ich. Der Rest ergibt sich."
+      }
+    ]
+  },
+  {
+    "type": "hotel",
+    "title": "Grand Hotel Knutschi",
+    "services": [
+      "Kaffeeservice",
+      "Massage",
+      "Lieblingsessen",
+      "Kuschelservice",
+      "Keine Haushaltspflichten"
+    ]
+  },
+  {
+    "type": "letter",
+    "title": "Ein Brief aus der Zukunft",
+    "text": "11. Dezember 2039\n\nDraußen ist es kalt. Drinnen brennen die Kerzen, und unsere Kinder freuen sich schon riesig auf Weihnachten. Wir erzählen ihnen Geschichten aus der Zeit, als wir noch auf unsere Hochzeit gewartet haben. Vielleicht lachen wir darüber, wie viele Pläne wir damals hatten und wie anders manche Dinge gekommen sind.\n\nWenn die Kinder abends im Bett sind und endlich ein bisschen Ruhe einkehrt, sitzen wir noch gemütlich zusammen. Vielleicht sind wir müde vom Familienalltag, aber glücklich über das kleine gemeinsame Leben, das wir uns aufgebaut haben.\n\nIch hoffe, wir sitzen dann immer noch genauso gern nebeneinander wie heute. Und dass wir nie vergessen, wie besonders es ist, einander zu haben."
+  },
+  {
+    "type": "escape",
+    "title": "Operation Knutschi",
+    "text": "Madame, du hast das Geheimnis gelöst. Mein kleines Versprechen an dich: Auch wenn der Alltag manchmal anstrengend ist, nehmen wir uns bewusst Zeit füreinander. Ich freue mich auf alles, was noch kommt. Dein Knutschi. ♡"
+  },
+  {
+    "type": "timeline",
+    "title": "Was ist uns am wichtigsten?",
+    "items": [
+      "Heiligabend",
+      "Silvester",
+      "Friendsmas",
+      "1. Advent"
+    ]
+  },
+  {
+    "type": "scratch",
+    "title": "Das goldene Rubbellos",
+    "prize": "Ich liebe dich über alles Madame und freue mich auf unsere gemeinsame Zukunft.",
+    "text": "Rubbel die goldene Fläche frei."
+  },
+  {
+    "type": "wheel",
+    "title": "Die besondere Date-Lotterie",
+    "prizes": [
+      "Wellness-Tag zu zweit",
+      "Sonnenaufgangsfrühstück",
+      "Berghütten-Auszeit",
+      "Überraschungsausflug",
+      "Hochzeitsreise planen",
+      "Besondere Wanderung"
+    ],
+    "labels": [
+      "Wellness",
+      "Frühstück",
+      "Berghütte",
+      "Ausflug",
+      "Reiseplanung",
+      "Wanderung"
+    ]
+  },
+  {
+    "type": "duel",
+    "title": "Schlag den Knutschi"
+  },
+  {
+    "type": "find",
+    "title": "Madames Winterwelt"
+  },
+  {
+    "type": "raclette",
+    "title": "Madames Raclette-Manufaktur"
+  },
+  {
+    "type": "letter",
+    "title": "Weniger, aber schöner.",
+    "text": "Meine liebe Madame,\n\nich wünsche mir, dass wir uns immer wieder ganz bewusst Zeit für schöne gemeinsame Unternehmungen nehmen. Dabei müssen wir gar nicht jedes Wochenende etwas vorhaben oder ständig etwas Neues erleben.\n\nLieber ein paar richtig schöne Erlebnisse, auf die wir uns beide freuen. Dinge, die wirklich zu uns passen, die uns guttun und an die wir uns auch später noch gerne erinnern. Nicht einfach irgendetwas unternehmen, nur damit wir etwas unternommen haben.\n\nIch freue mich darauf, solche besonderen Momente mit dir zu finden und gemeinsam zu erleben. Qualität statt Quantität – auch bei unseren Dates. ♡"
+  },
+  {
+    "type": "ski",
+    "title": "Madame auf der Piste"
+  },
+  {
+    "type": "riddles",
+    "title": "Kleine Weihnachtsrätsel",
+    "questions": [
+      {
+        "q": "Ich falle vom Himmel und schmelze in deiner Hand.",
+        "a": "SCHNEE"
+      },
+      {
+        "q": "Ich brenne am Adventskranz.",
+        "a": "KERZE"
+      },
+      {
+        "q": "Bei mir findet man Maria, Josef und das Jesuskind. Was bin ich?",
+        "a": "KRIPPE"
+      }
+    ]
+  },
+  {
+    "type": "capsule",
+    "title": "Unsere Zeitkapsel",
+    "questions": [
+      "Was wünschen wir uns für unser erstes Jahr als Ehepaar?",
+      "Was möchten wir unbedingt miteinander erleben?",
+      "Was soll sich zwischen uns niemals verändern?"
+    ]
+  },
+  {
+    "type": "letter",
+    "title": "Ich freue mich auf unsere Zukunft",
+    "text": "Bald darf ich dich meine Frau nennen. Darauf freue ich mich unglaublich. Aber eigentlich freue ich mich noch mehr auf das, was danach kommt: auf gemeinsame Entscheidungen, spontane Ausflüge, gemütliche Sonntage und die ganz normalen Tage, die unser Leben ausmachen.\n\nIch möchte nicht nur einen wunderschönen Hochzeitstag mit dir. Ich möchte ein wunderschönes Leben mit dir."
+  },
+  {
+    "type": "globe",
+    "title": "Unser Weihnachtsmoment",
+    "prize": "Zeit für uns",
+    "video": "",
+    "text": "Frohe Weihnachten, meine Madame.\n\nIch hoffe, dieser Kalender hat dir viele kleine schöne Momente geschenkt. Heute beginnt unsere ganz besondere Weihnachtszeit in den Bergen – mit Schnee, gemeinsamen Abfahrten und ganz viel Zeit für uns.\n\nUnsere letzte Weihnachtszeit, bevor wir Mann und Frau werden. Ich freue mich auf alles, was noch vor uns liegt.\n\nIch liebe dich.",
+    "audio": ""
+  }
 ];
-const YEAR=2026, PREVIEW=new URLSearchParams(location.search).get("preview")==="1", KEY="advent-2026-v1";
+const YEAR=2026, PREVIEW=new URLSearchParams(location.search).get("preview")==="1", KEY="advent-2026-v1";let simulatedDay=null;
 const ORDER=[1,8,17,4,12,6,21,15,3,19,10,23,14,2,24,9,20,11,5,16,7,22,13,18];
-const LETTERS={2:"Z",3:"H",7:"E",9:"O",12:"T",13:"H",17:"C",20:"I"};const LETTER_DAYS=Object.keys(LETTERS).map(Number);
+const LETTERS={2:"Z",3:"H",7:"E",9:"O",12:"T",13:"H",17:"C",21:"I"};const LETTER_DAYS=Object.keys(LETTERS).map(Number);
 const $=s=>document.querySelector(s), modal=$("#modal"), content=$("#content");
-let saved={opened:[],wheel:{},completed:[],letters:{},bonus:false,best:{}}, cleanup=()=>{}, current=0;
+let saved={opened:[],wheel:{},completed:[],letters:{},bonus:false,best:{},vouchers:{},capsule:null,sound:false,music:false}, cleanup=()=>{}, current=0;
 let unlocked=false, accessDate="";try{localStorage.removeItem("advent-2026-welcome")}catch{}
 function berlinDate(){return new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}
 function accessValid(){return unlocked&&accessDate===berlinDate()}
@@ -72,11 +387,13 @@ function checkAccess(){if(unlocked&&!accessValid()){unlocked=false;accessDate=""
 function showAccess(){ $("#gate").hidden=unlocked;$("#calendar").hidden=!unlocked;if(unlocked)renderDoors(); }
 $("#gateForm").addEventListener("submit",e=>{e.preventDefault();const a=$("#gateAnswer");if(a.value.trim().toLocaleLowerCase("de-DE")==="madame"){unlocked=true;accessDate=berlinDate();a.value="";$("#gateMessage").textContent="";showAccess();window.scrollTo(0,0)}else{$("#gateMessage").textContent="Noch nicht ganz, mein Schatz. Versuch es noch einmal. ♡";a.select()}});
 
-try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&Array.isArray(x.opened))saved={opened:x.opened,wheel:x.wheel||{},completed:Array.isArray(x.completed)?x.completed:[],letters:x.letters||{},bonus:!!x.bonus,best:x.best||{}}}catch{}
+try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&Array.isArray(x.opened))saved={opened:x.opened,wheel:x.wheel||{},completed:Array.isArray(x.completed)?x.completed:[],letters:x.letters||{},bonus:!!x.bonus,best:x.best||{},vouchers:x.vouchers||{},capsule:x.capsule||null,sound:!!x.sound,music:!!x.music}}catch{}
 if(saved.letters[4]&&!saved.letters[3]){saved.letters[3]=saved.letters[4];delete saved.letters[4];saved.completed=saved.completed.filter(k=>k!==4);if(!saved.completed.includes(3))saved.completed.push(3)}
-if(PREVIEW)saved={opened:[],wheel:{},completed:[],letters:{},bonus:false,best:{}};
+if(saved.letters[20]&&!saved.letters[21]){saved.letters[21]=saved.letters[20];delete saved.letters[20];saved.completed=saved.completed.filter(k=>k!==20);if(!saved.completed.includes(21))saved.completed.push(21)}
+if(PREVIEW)saved={opened:[],wheel:{},completed:[],letters:{},bonus:false,best:{},vouchers:{},capsule:null,sound:false,music:false};
 function save(){if(!PREVIEW)try{localStorage.setItem(KEY,JSON.stringify(saved))}catch{}}
-function nowDay(){const a=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date()).map(x=>[x.type,x.value]));const y=+a.year,m=+a.month;return y<YEAR||y===YEAR&&m<12?0:y>YEAR?24:Math.min(24,+a.day)}
+function allPreview(){return PREVIEW&&simulatedDay===null}
+function nowDay(){if(PREVIEW&&simulatedDay!==null)return simulatedDay;const a=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date()).map(x=>[x.type,x.value]));const y=+a.year,m=+a.month;return y<YEAR||y===YEAR&&m<12?0:y>YEAR?24:Math.min(24,+a.day)}
 function node(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
 function add(parent,tag,cls,txt){const e=node(tag,cls,txt);parent.append(e);return e}
 function btn(parent,txt,fn,cls="primary"){const b=add(parent,"button",cls,txt);b.type="button";b.onclick=fn;return b}
@@ -84,12 +401,12 @@ function say(txt,cls=""){return add(content,"p",cls,txt)}
 function done(txt="Geschafft! ♡"){if(!content.querySelector(".success"))say(txt,"success");else content.querySelector(".success").textContent=txt;completeDay();}
 function shuffled(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function showMedia(d){if(d.photo){const i=add(content,"img","photo");i.src=d.photo;i.alt="Eine Erinnerung"}if(d.audio){const a=add(content,"audio");a.controls=true;a.src=d.audio}if(d.video){const v=add(content,"video");v.controls=true;v.playsInline=true;v.src=d.video}if(d.link){const p=add(content,"p");const a=add(p,"a","","Anhören / ansehen");a.href=d.link;a.target="_blank";a.rel="noopener noreferrer"}}
-function renderSecret(){const p=$("#secretPanel");const count=LETTER_DAYS.filter(k=>saved.letters[k]).length;p.hidden=!PREVIEW&&nowDay()<2&&count===0;if(p.hidden)return;p.replaceChildren();add(p,"h3","","Ein kleines Geheimnis");add(p,"p","",count+" von 8 goldenen Buchstaben entdeckt");const letters=add(p,"div","secretletters");LETTER_DAYS.forEach(k=>add(letters,"span",saved.letters[k]?"collected":"",saved.letters[k]||"·"));add(p,"p","",saved.bonus?"Du hast das Geheimnis gelüftet. ♡":"Sammle die Buchstaben in den Spielen. Am 24. Dezember ergeben sie ein besonderes Wort.");if(PREVIEW||nowDay()>=24){const b=btn(p,saved.bonus?"Das 25. Türchen noch einmal öffnen":"Das geheime Türchen",openBonus,"");b.disabled=count<8&&!saved.bonus;if(count<8)add(p,"p","","Fehlende Buchstaben kannst du in den früheren Spielen nachholen.");}}
-function celebrate(){const layer=add(content,"div","confetti");layer.setAttribute("aria-hidden","true");for(let i=0;i<18;i++){const c=add(layer,"i");c.style.left=(i*37%100)+"%";c.style.setProperty("--dx",((i%5)-2)*24+"px");c.style.animationDelay=(i%4*.04)+"s";}setTimeout(()=>layer.remove(),1300)}
-function completeDay(){if(current<1||current>24)return;const fresh=!saved.completed.includes(current);if(fresh)saved.completed.push(current);const letter=LETTERS[current];if(letter&&!saved.letters[current]){saved.letters[current]=letter;const r=add(content,"div","reward");add(r,"div","gameprogress","EIN GOLDENER BUCHSTABE");add(r,"strong","coin",letter);add(r,"p","","Ein Stück des Weihnachtsgeheimnisses. Bewahre es gut auf!");celebrate()}else if(fresh)celebrate();save();renderDoors()}
-function openBonus(){if(!checkAccess()||(!PREVIEW&&nowDay()<24)||(!saved.bonus&&!LETTER_DAYS.every(k=>saved.letters[k])))return;cleanup();cleanup=()=>{};current=25;$("#daylabel").textContent="Ein geheimes 25. Türchen";$("#doorTitle").textContent="Unser nächstes Kapitel";content.replaceChildren();if(!modal.open)modal.showModal();function reveal(){content.replaceChildren();saved.bonus=true;save();renderDoors();const l=add(content,"div","letter");add(l,"p","bonusletter","Madame,\n\nacht kleine Buchstaben und ein großes Wort. Es steht für einen Tag, auf den ich mich von Herzen freue. Aber noch mehr freue ich mich auf all die Tage danach: auf unseren Alltag, unsere Abenteuer und darauf, gemeinsam weiterzuwachsen.\n\nDanke, dass du mit mir dieses nächste Kapitel aufschlägst. Frohe Weihnachten, mein Schatz.");add(l,"p","signature","In Liebe, dein Knutschi. ♡");celebrate()}if(saved.bonus){reveal();return}say("Aus deinen acht Buchstaben entsteht ein Wort, das für unsere gemeinsame Zukunft steht.");const r=add(content,"div","secretletters");LETTER_DAYS.forEach(k=>add(r,"span","collected",saved.letters[k]));const input=add(content,"input");input.placeholder="Dein Lösungswort";input.maxLength=8;input.autocomplete="off";input.setAttribute("aria-label","Lösungswort");const feedback=say("","note");const test=()=>{if(input.value.trim().toUpperCase()==="HOCHZEIT")reveal();else feedback.textContent="Fast! Ordne die Buchstaben neu. ♡"};btn(content,"Geheimnis lüften",test);input.onkeydown=e=>{if(e.key==="Enter")test()};}
-function renderDoors(){const root=$("#doors"),n=nowDay();root.replaceChildren();$("#status").textContent= n===0&&!PREVIEW?"Ab 1. Dezember":saved.opened.length+" von 24 geöffnet";$("#progress").style.width=(saved.opened.length/24*100)+"%";ORDER.forEach(day=>{const opened=saved.opened.includes(day),available=PREVIEW||day<=n;const b=btn(root,"",()=>openDay(day),"door"+(opened?" opened":available?" available":"")+(day===24?" final":"")+(saved.completed.includes(day)?" completed":"")+(!PREVIEW&&day===n&&n>0?" today":""));b.disabled=!available;b.setAttribute("aria-label",day+". Dezember – "+(available?(opened?"geöffnet":"verfügbar"):"noch geschlossen"));add(b,"span","num",day);add(b,"small","",!PREVIEW&&day===n&&n>0?"Heute":opened?"♡":available?"✧":"·")});renderSecret()}
-function openDay(day){if(!checkAccess()||(!PREVIEW&&day>nowDay()))return;cleanup();cleanup=()=>{};current=day;if(!saved.opened.includes(day)){saved.opened.push(day);save();renderDoors()}const d=DAYS[day-1];$("#daylabel").textContent=day+". Dezember";$("#doorTitle").textContent="Dein Adventsmoment";content.replaceChildren();if(!modal.open)modal.showModal();if(saved.completed.includes(day)){showDayContent(d);return}const stage=add(content,"div","revealstage"),kind=["letter","hearts","magazine","globe"].includes(d.type)?"letter":["gift","scratch","wheel","friday","raclette"].includes(d.type)?"gift":"game";const object=add(stage,"div","reveal-object "+kind);if(kind==="letter")add(object,"div","flap");add(object,"div","seal",kind==="game"?"✧":"♡");const b=btn(stage,kind==="letter"?"Siegel öffnen":kind==="gift"?"Geschenk auspacken":"Überraschung entdecken",()=>{b.disabled=true;object.classList.add("revealing");const delay=matchMedia("(prefers-reduced-motion: reduce)").matches?0:650;const timer=setTimeout(()=>{if(modal.open&&current===day&&accessValid())showDayContent(d)},delay);cleanup=()=>clearTimeout(timer)});}
+function renderSecret(){const p=$("#secretPanel");const count=LETTER_DAYS.filter(k=>saved.letters[k]).length;p.hidden=!allPreview()&&nowDay()<2&&count===0;if(p.hidden)return;p.replaceChildren();add(p,"h3","","Ein kleines Geheimnis");add(p,"p","",count+" von 8 goldenen Buchstaben entdeckt");const letters=add(p,"div","secretletters");LETTER_DAYS.forEach(k=>add(letters,"span",saved.letters[k]?"collected":"",saved.letters[k]||"·"));add(p,"p","",saved.bonus?"Du hast das Geheimnis gelüftet. ♡":"Sammle die Buchstaben in den Spielen. Am 24. Dezember ergeben sie ein besonderes Wort.");if(allPreview()||nowDay()>=24){const b=btn(p,saved.bonus?"Das 25. Türchen noch einmal öffnen":"Das geheime Türchen",openBonus,"");b.disabled=count<8&&!saved.bonus;if(count<8)add(p,"p","","Fehlende Buchstaben kannst du in den früheren Spielen nachholen.");}}
+function celebrate(){playChime("success");const layer=add(content,"div","confetti");layer.setAttribute("aria-hidden","true");for(let i=0;i<18;i++){const c=add(layer,"i");c.style.left=(i*37%100)+"%";c.style.setProperty("--dx",((i%5)-2)*24+"px");c.style.animationDelay=(i%4*.04)+"s";}setTimeout(()=>layer.remove(),1300)}
+function completeDay(){if(current<1||current>24)return;const fresh=!saved.completed.includes(current);if(fresh)saved.completed.push(current);const letter=LETTERS[current];if(letter&&!saved.letters[current]){saved.letters[current]=letter;const r=add(content,"div","reward");add(r,"div","gameprogress","EIN GOLDENER BUCHSTABE");add(r,"strong","coin golden-coin",letter);add(r,"p","","Ein Stück des Weihnachtsgeheimnisses. Bewahre es gut auf!");celebrate()}else if(fresh)celebrate();save();renderDoors()}
+function openBonus(){if(!checkAccess()||(!allPreview()&&nowDay()<24)||(!saved.bonus&&!LETTER_DAYS.every(k=>saved.letters[k])))return;cleanup();cleanup=()=>{};current=25;$("#daylabel").textContent="Ein geheimes 25. Türchen";$("#doorTitle").textContent="Unser nächstes Kapitel";content.replaceChildren();if(!modal.open)modal.showModal();function reveal(){content.replaceChildren();saved.bonus=true;save();renderDoors();const finale=add(content,"div","wedding-finale");add(finale,"div","wedding-rings","◯◯");add(finale,"div","gameprogress","FOREVER STARTS HERE");add(finale,"h3","","24. Juli 2027");const counter=add(finale,"div","wedding-count","");const base=PREVIEW?Date.UTC(2026,11,simulatedDay??24):Date.parse(berlinDate()+"T00:00:00Z");const remaining=Math.max(0,Math.round((Date.UTC(2027,6,24)-base)/86400000));counter.textContent=remaining>0?remaining+" Tage":"Unser gemeinsames Kapitel";add(finale,"p","","Bis wir Mann und Frau werden. ♡");const l=add(content,"div","letter");add(l,"p","bonusletter","Madame,\n\nacht kleine Buchstaben und ein großes Wort. Es steht für einen Tag, auf den ich mich von Herzen freue. Aber noch mehr freue ich mich auf all die Tage danach: auf unseren Alltag, unsere Abenteuer und darauf, gemeinsam weiterzuwachsen.\n\nDanke, dass du mit mir dieses nächste Kapitel aufschlägst. Frohe Weihnachten, mein Schatz.");add(l,"p","signature","In Liebe, dein Knutschi. ♡");celebrate()}if(saved.bonus){reveal();return}say("Aus deinen acht Buchstaben entsteht ein Wort, das für unsere gemeinsame Zukunft steht.");const r=add(content,"div","secretletters");LETTER_DAYS.forEach(k=>add(r,"span","collected",saved.letters[k]));const input=add(content,"input");input.placeholder="Dein Lösungswort";input.maxLength=8;input.autocomplete="off";input.setAttribute("aria-label","Lösungswort");const feedback=say("","note");const test=()=>{if(input.value.trim().toUpperCase()==="HOCHZEIT")reveal();else feedback.textContent="Fast! Ordne die Buchstaben neu. ♡"};btn(content,"Geheimnis lüften",test);input.onkeydown=e=>{if(e.key==="Enter")test()};}
+function renderDoors(){updateToolbar();const root=$("#doors"),n=nowDay();root.replaceChildren();$("#status").textContent= n===0&&!allPreview()?"Ab 1. Dezember":saved.opened.length+" von 24 geöffnet";$("#progress").style.width=(saved.opened.length/24*100)+"%";ORDER.forEach(day=>{const opened=saved.opened.includes(day),available=allPreview()||day<=n;const b=btn(root,"",()=>openDay(day),"door"+(opened?" opened":available?" available":"")+(day===24?" final":"")+(saved.completed.includes(day)?" completed":"")+(!allPreview()&&day===n&&n>0?" today":""));b.disabled=!available;b.setAttribute("aria-label",day+". Dezember – "+(available?(opened?"geöffnet":"verfügbar"):"noch geschlossen"));add(b,"span","num",day);add(b,"small","",!allPreview()&&day===n&&n>0?"Heute":opened?"♡":available?"✧":"·")});renderSecret()}
+function openDay(day){if(!checkAccess()||(!allPreview()&&day>nowDay()))return;cleanup();cleanup=()=>{};current=day;if(!saved.opened.includes(day)){saved.opened.push(day);save();renderDoors()}const d=DAYS[day-1];$("#daylabel").textContent=day+". Dezember";$("#doorTitle").textContent="Dein Adventsmoment";content.replaceChildren();if(!modal.open)modal.showModal();if(saved.completed.includes(day)){showDayContent(d);return}const stage=add(content,"div","revealstage"),kind=["letter","hearts","magazine","globe","capsule"].includes(d.type)?"letter":["gift","scratch","wheel","friday","raclette","hotel"].includes(d.type)?"gift":"game";const object=add(stage,"div","reveal-object "+kind);if(kind==="letter")add(object,"div","flap");add(object,"div","seal",kind==="game"?"✧":"♡");const b=btn(stage,kind==="letter"?"Siegel öffnen":kind==="gift"?"Geschenk auspacken":"Überraschung entdecken",()=>{b.disabled=true;object.classList.add("revealing");const delay=matchMedia("(prefers-reduced-motion: reduce)").matches?0:650;const timer=setTimeout(()=>{if(modal.open&&current===day&&accessValid()){playChime("open");showDayContent(d)}},delay);cleanup=()=>clearTimeout(timer)});}
 $("#close").onclick=()=>modal.close();modal.addEventListener("close",()=>{cleanup();cleanup=()=>{};content.querySelectorAll("audio,video").forEach(m=>m.pause())});modal.addEventListener("click",e=>{if(e.target===modal)modal.close()});
 function showDayContent(d){cleanup();cleanup=()=>{};$("#doorTitle").textContent=d.title;content.replaceChildren();content.classList.remove("content-in");void content.offsetWidth;content.classList.add("content-in");renderGame(d);if(["letter","gift"].includes(d.type))completeDay();if(LETTERS[current]&&saved.letters[current]&&!content.querySelector(".reward")){const note=add(content,"p","note","Goldener Buchstabe bereits gesammelt: "+saved.letters[current]+" ✧");}}
 function renderDuel(){
@@ -108,7 +425,7 @@ function reaction(){reset();head("REAKTIONSDUELL");say("Warte, bis das Feld grü
 function arm(){phase="waiting";pad.className="duel-pad wait";pad.textContent="Warten …";hint.textContent="";waitTimer=later(()=>{phase="green";goAt=performance.now();pad.className="duel-pad ready";pad.textContent="JETZT!"},1300+Math.random()*2200)}
 pad.onclick=()=>{if(phase==="idle"){arm();return}if(phase==="waiting"){clearTimeout(waitTimer);timers.delete(waitTimer);phase="retry";pad.className="duel-pad bad";pad.textContent="Zu früh!";hint.textContent="Fehlstart: 1.000 ms für diesen Versuch.";values.push(1000)}else if(phase==="green"){const v=Math.round(performance.now()-goAt);phase="retry";values.push(v);pad.className="duel-pad";pad.textContent=v+" ms";hint.textContent="Gut reagiert!"}else return;trial++;pad.disabled=true;later(()=>{if(trial===3){const v=[...values].sort((a,b)=>a-b)[1];turnResult(v,v+" ms")}else{note.textContent="Versuch "+(trial+1)+" von 3";phase="idle";pad.disabled=false;pad.className="duel-pad";pad.textContent="Nächster Versuch";hint.textContent=""}},850)}}
 function memory(){reset();head("GEDÄCHTNIS-CHALLENGE");say("Merke dir die Zahlenfolge. Danach gibst du sie aus dem Gedächtnis ein. Drei Stufen: 4, 6 und 8 Ziffern.");let level=0,total=0;function stage(){reset();head("GEDÄCHTNIS · STUFE "+(level+1)+" VON 3");const len=[4,6,8][level],digits=Array.from({length:len},()=>Math.floor(Math.random()*10)).join("");say("Merke dir diese "+len+" Ziffern.");add(content,"div","duel-digits",digits);later(()=>{reset();head("GEDÄCHTNIS · STUFE "+(level+1)+" VON 3");say("Welche Ziffern waren es?");let guess="";const view=add(content,"div","duel-digits","·".repeat(len));const keys=add(content,"div","duel-keypad");function draw(){view.textContent=guess+"·".repeat(len-guess.length);check.disabled=guess.length!==len}let check;["1","2","3","4","5","6","7","8","9","⌫","0"].forEach(k=>btn(keys,k,()=>{guess=k==="⌫"?guess.slice(0,-1):(guess+k).slice(0,len);draw()},"choice"));check=btn(content,"Antwort prüfen",()=>{check.disabled=true;keys.querySelectorAll("button").forEach(b=>b.disabled=true);let correct=0;for(let i=0;i<len;i++)if(guess[i]===digits[i])correct++;total+=correct;say(correct+" von "+len+" Ziffern an der richtigen Position. Lösung: "+digits,"note");btn(content,level===2?"Ergebnis":"Nächste Stufe",()=>{level++;if(level===3)turnResult(total,total+" / 18");else stage()})});draw()},len*650+1000)}stage()}
-function target(){reset();head("GESCHICKLICHKEITSDUELL");say("Tippe nacheinander auf 12 goldene Sterne. Die Zeit läuft ab dem ersten Stern. Falsche Felder kosten 0,5 Sekunden.");const start=btn(content,"Bereit zum Start",()=>{start.remove();let hits=0,misses=0,at=-1,t0=performance.now(),finished=false;const note=add(content,"p","note","0 / 12 Sterne"),grid=add(content,"div","duel-targets"),cells=[];function next(){let n;do{n=Math.floor(Math.random()*16)}while(n===at);at=n;cells.forEach((b,i)=>{b.className=i===at?"active":"";b.textContent=i===at?"✦":"·"})}for(let i=0;i<16;i++)cells.push(btn(grid,"·",()=>{if(finished)return;if(i!==at){misses++;note.textContent=hits+" / 12 Sterne · "+misses+" Fehler";return}hits++;note.textContent=hits+" / 12 Sterne · "+misses+" Fehler";if(hits===12){finished=true;const ms=Math.round(performance.now()-t0+misses*500);turnResult(ms,(ms/1000).toFixed(2).replace(".",",")+" s")}else next()},""));next()})}
+function target(){reset();head("GESCHICKLICHKEITSDUELL");say("Tippe nacheinander auf 12 goldene Sterne. Die Zeit läuft ab dem ersten Antippen. Falsche Felder kosten 0,5 Sekunden.");const start=btn(content,"Bereit zum Start",()=>{start.remove();let hits=0,misses=0,at=-1,t0=0,finished=false;const note=add(content,"p","note","0 / 12 Sterne"),grid=add(content,"div","duel-targets"),cells=[];function next(){let n;do{n=Math.floor(Math.random()*16)}while(n===at);at=n;cells.forEach((b,i)=>{b.className=i===at?"active":"";b.textContent=i===at?"✦":"·"})}for(let i=0;i<16;i++)cells.push(btn(grid,"·",()=>{if(finished)return;if(!t0)t0=performance.now();if(i!==at){misses++;note.textContent=hits+" / 12 Sterne · "+misses+" Fehler";return}hits++;note.textContent=hits+" / 12 Sterne · "+misses+" Fehler";if(hits===12){finished=true;const ms=Math.round(performance.now()-t0+misses*500);turnResult(ms,(ms/1000).toFixed(2).replace(".",",")+" s")}else next()},""));next()})}
 function clock(){reset();head("ZEITGEFÜHL");say("Wie gut ist deine innere Uhr? Starte und stoppe genau nach gefühlten 5 Sekunden. Ohne sichtbaren Countdown! Drei Versuche, der mittlere Abstand zählt.");let n=0,values=[],t0=0,running=false;const label=add(content,"p","note","Versuch 1 von 3"),symbol=add(content,"div","duel-clock","✧"),b=btn(content,"Start",()=>{if(!running){running=true;t0=performance.now();symbol.textContent="⌛";b.textContent="Stopp";return}running=false;const elapsed=performance.now()-t0,delta=Math.round(Math.abs(elapsed-5000));values.push(delta);symbol.textContent="♡";label.textContent="Abweichung: "+(delta/1000).toFixed(2).replace(".",",")+" s";b.disabled=true;n++;later(()=>{if(n===3){const v=[...values].sort((a,b)=>a-b)[1];turnResult(v,(v/1000).toFixed(2).replace(".",",")+" s Abweichung")}else{b.disabled=false;b.textContent="Start";symbol.textContent="✧";label.textContent="Versuch "+(n+1)+" von 3"}},950)});}
 function tic(game,tally){reset();head("TIC-TAC-TOE · PARTIE "+(game+1)+" VON 2");const board=Array(9).fill(-1),lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];let p=game,over=false;const note=add(content,"p","",names[p]+" ist dran · "+(p===0?"♡":"✕"));const grid=add(content,"div","duel-board"),cells=[];for(let i=0;i<9;i++){const b=btn(grid,"",()=>{if(over||board[i]!==-1)return;board[i]=p;b.textContent=p===0?"♡":"✕";b.disabled=true;const win=lines.find(l=>l.every(k=>board[k]===p));if(win||board.every(x=>x!==-1)){over=true;cells.forEach(c=>c.disabled=true);if(win){win.forEach(k=>cells[k].classList.add("win"));tally[p]++;note.textContent=names[p]+" gewinnt die Partie!"}else{tally[0]+=.5;tally[1]+=.5;note.textContent="Unentschieden!"}btn(content,game===0?"Zweite Partie →":"Rundenergebnis ansehen",()=>{if(game===0)tic(1,tally);else{results=tally.map(v=>({value:v,label:String(v).replace(".",",")+" / 2"}));finishRound(1)}});return}p=1-p;note.textContent=names[p]+" ist dran · "+(p===0?"♡":"✕")},"");b.setAttribute("aria-label","Feld "+(i+1));cells.push(b)}}
 function final(){reset();head("DIE SIEGEREHRUNG");const winner=scores[0]===scores[1]?-1:scores[0]>scores[1]?0:1;add(content,"div","duel-trophy","♕");add(content,"div","duel-result",winner<0?"Ihr seid beide Gewinner!":names[winner]+" gewinnt!");say(winner<0?"Ihr habt beide einen kleinen Wunsch frei.":names[winner]+" hat einen Wunsch frei. Der andere darf ihn erfüllen. ♡");const table=add(content,"table","duel-results-table"),header=add(table,"tr");["Spiel","Madame","Knutschi"].forEach(t=>add(header,"th","",t));history.forEach(h=>{const row=add(table,"tr");add(row,"td","",h.name);h.results.forEach(v=>add(row,"td","",v))});add(content,"p","note","Dein Knutschi. ♡");done("Duell abgeschlossen!");btn(content,"Revanche spielen",()=>{clearTimers();renderDuel()},"choice duel-restart")}
@@ -146,13 +463,34 @@ function finish(){cleanup();cleanup=()=>{};saved.best.ski=Math.max(saved.best.sk
 add(content,"div","ski-brand","ROAD TO ISCHGL");add(content,"div","duel-trophy","❄");say("Madame, bald geht es für uns nach Ischgl! Sammle auf deiner ersten virtuellen Abfahrt so viele goldene Herzen wie möglich. Wechsle mit den Pfeilen oder per Wischgeste die Spur. Keine Sorge: Verpasste Tore sind kein Problem.");btn(content,"Auf die Piste! ⛷",start);
 }
 
+let audioContext=null,musicTimer=null,musicStep=0;
+function tone(freq,when,duration,volume=.05){if(!audioContext)return;const o=audioContext.createOscillator(),g=audioContext.createGain();o.type="sine";o.frequency.value=freq;g.gain.setValueAtTime(0,when);g.gain.linearRampToValueAtTime(volume,when+.025);g.gain.exponentialRampToValueAtTime(.001,when+duration);o.connect(g);g.connect(audioContext.destination);o.start(when);o.stop(when+duration+.03)}
+function prepareAudio(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return false;if(!audioContext)audioContext=new C();if(audioContext.state==="suspended")audioContext.resume().catch(()=>{});return true}catch{return false}}
+function playChime(kind){if(!saved.sound||!prepareAudio())return;const start=audioContext.currentTime;const notes=kind==="success"?[523.25,659.25,783.99,1046.5]:[659.25,880];notes.forEach((v,i)=>tone(v,start+i*.11,.32,.045))}
+function stopMusic(){clearInterval(musicTimer);musicTimer=null}
+function startMusic(){stopMusic();if(!saved.music||!prepareAudio())return;const chords=[[261.63,329.63,392],[220,261.63,329.63],[174.61,220,261.63],[196,246.94,293.66]];const play=()=>{if(document.hidden||!accessValid())return;const t=audioContext.currentTime;chords[musicStep++%4].forEach((v,i)=>tone(v,t+i*.31,1.8,.018))};play();musicTimer=setInterval(play,2400)}
+function updateToolbar(){const b=$("#soundButton"),m=$("#musicButton"),v=$("#voucherButton");b.textContent=saved.sound?"Ton an":"Ton aus";b.setAttribute("aria-pressed",String(saved.sound));m.textContent=saved.music?"Musik an":"Musik aus";m.setAttribute("aria-pressed",String(saved.music));v.textContent="♡ Meine Gutscheine"+(Object.keys(saved.vouchers||{}).length?" ("+Object.keys(saved.vouchers).length+")":"")}
+function setVoucher(id,title,detail){saved.vouchers=saved.vouchers||{};const old=saved.vouchers[id];saved.vouchers[id]={title,detail,redeemed:old?.redeemed||false};save();updateToolbar()}
+function copyOrDownload(text,filename){const blob=new Blob([text],{type:"text/plain;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function showVouchers(){if(!checkAccess())return;cleanup();cleanup=()=>{};current=0;$("#daylabel").textContent="Für unsere gemeinsame Zeit";$("#doorTitle").textContent="Madames Gutscheine";content.replaceChildren();if(!modal.open)modal.showModal();const all=Object.entries(saved.vouchers||{});if(!all.length){say("Hier sammeln sich deine gewonnenen Erlebnisse. ♡");return}all.forEach(([id,v])=>{const c=add(content,"div","voucher-card"+(v.redeemed?" redeemed":""));add(c,"h3","",v.title);add(c,"p","note",v.detail);btn(c,v.redeemed?"Wieder als offen markieren":"Als eingelöst markieren",()=>{v.redeemed=!v.redeemed;save();showVouchers()},"choice")})}
+function renderMatchQuiz(d){let n=0,score=0;function draw(){content.replaceChildren();const q=d.questions[n];add(content,"div","gameprogress","FRAGE "+(n+1)+" VON "+d.questions.length);say(q.q);let locked=false;const options=q.a.map((v,i)=>btn(content,v,()=>{if(locked)return;locked=true;options.forEach(b=>b.disabled=true);options[q.correct].classList.add("right");if(i===q.correct){score++;playChime("open")}else options[i].classList.add("wrong");const r=add(content,"div","quiz-reveal");add(r,"div","gameprogress","KNUTSCHIS ANTWORT");add(r,"p","",q.a[q.correct]);add(r,"p","",q.why);btn(content,n===d.questions.length-1?"Ergebnis":"Weiter →",()=>{n++;if(n===d.questions.length)finish();else draw()})},"choice quiz-option"))}function finish(){content.replaceChildren();add(content,"div","duel-trophy","♡");add(content,"div","quiz-score",score+" / "+d.questions.length);say(score===d.questions.length?"Madame kennt ihren Knutschi perfekt!":"So oder so: Meine Lieblingsfrau bleibt Madame.");done("Knutschi-Quiz abgeschlossen!");btn(content,"Noch einmal spielen",()=>renderMatchQuiz(d),"choice")}draw()}
+function renderHotel(d){content.replaceChildren();const c=add(content,"div","hotel-card");add(c,"div","gameprogress","★ ★ ★ ★ ★");add(c,"h3","","Grand Hotel Knutschi");add(c,"p","","Exklusiv für einen einzigen Gast. Wähle deinen persönlichen Verwöhnservice.");const checks=[];const previous=saved.vouchers?.hotel?.services||[];d.services.forEach(v=>{const l=add(c,"label","hotel-service");const input=add(l,"input");input.type="checkbox";input.checked=previous.includes(v);add(l,"span","",v);checks.push([v,input])});const p=add(c,"div","hotel-price");add(p,"span","","Gesamtpreis");add(p,"strong","","0,00 €");const go=btn(content,"Aufenthalt buchen ♡",()=>{const sel=checks.filter(x=>x[1].checked).map(x=>x[0]);if(!sel.length){say("Wähle mindestens einen Service.","note");return}setVoucher("hotel","Grand Hotel Knutschi",sel.join(" · ")+" · Termin nach Absprache.");saved.vouchers.hotel.services=sel;save();content.replaceChildren();const card=add(content,"div","hotel-card");add(card,"div","gameprogress","BUCHUNGSBESTÄTIGUNG");add(card,"h3","","Willkommen, Madame!");add(card,"p","","Dein Aufenthalt ist gebucht. Knutschi kümmert sich um alles.");sel.forEach(v=>add(card,"div","hotel-service","✓ "+v));add(card,"p","signature","Dein Knutschi. ♡");done("Gutschein in deiner Sammlung gespeichert.");btn(content,"Buchung ändern",()=>renderHotel(d),"choice")});function update(){go.disabled=!checks.some(x=>x[1].checked)}checks.forEach(x=>x[1].onchange=update);update()}
+function renderEscape(d){let stage=0,keys=[],selected=[];const challenges=[{q:"Welches Getränk gehört zu unserem perfekten Freitagmorgen?",opts:["Tee","Kaffee","Wasser","Kakao"],answer:1,digit:"2",hint:"Coffee in the Making."},{q:"Wie viele Buchstaben hat unser Insider VFTT?",opts:["3","4","5","6"],answer:1,digit:"4",hint:"Zähle die Buchstaben."},{q:"Welcher Monat ist der Monat unserer Hochzeit?",opts:["Mai","Juni","Juli","August"],answer:2,digit:"7",hint:"Unser nächstes großes Kapitel."}];function header(){add(content,"div","gameprogress","MISSION · "+Math.min(stage+1,4)+" VON 4");const row=add(content,"div","escape-keys");for(let i=0;i<3;i++)add(row,"span",keys[i]?"found":"",keys[i]||"✧")}function draw(){content.replaceChildren();header();if(stage===3){say("Du hast drei Schlüsselziffern gefunden. Gib sie in der Reihenfolge deiner Missionen ein.");const inp=add(content,"input");inp.inputMode="numeric";inp.maxLength=3;inp.placeholder="• • •";const feedback=say("","note");const check=()=>{if(inp.value.trim()===keys.join("")){content.replaceChildren();const l=add(content,"div","letter");add(l,"p","",d.text);done("Mission erfüllt! ♡")}else feedback.textContent="Fast! Schau auf deine drei Schlüsselziffern."};btn(content,"Tresor öffnen",check);inp.onkeydown=e=>{if(e.key==="Enter")check()};return}const q=challenges[stage],card=add(content,"div","escape-card");add(card,"div","duel-trophy","✧");add(card,"h3","",q.q);const msg=add(card,"p","note","");let locked=false;const options=q.opts.map((v,i)=>btn(card,v,()=>{if(locked)return;if(i===q.answer){locked=true;options.forEach(b=>b.disabled=true);keys.push(q.digit);playChime("open");msg.textContent="Schlüssel gefunden: "+q.digit;btn(card,"Weiter →",()=>{stage++;draw()})}else{options[i].disabled=true;msg.textContent=q.hint}},"choice"));}say("Ein geheimer Liebesbrief wartet in einem Tresor. Drei Rätsel liefern die Schlüssel.");btn(content,"Mission starten",draw)}
+function renderWinterFind(){const targets=[["☕","Kaffee",22,59],["🧩","Puzzleteil",66,80],["🍔","Burger",81,67],["🎿","Ski",13,83],["💍","Ring",73,39],["🧀","Raclette",40,72],["♥","Herz",55,25]];say("Finde sieben kleine Dinge aus unserer gemeinsamen Welt.");const scene=add(content,"div","winter-art");scene.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 336"><defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#563144"/><stop offset="1" stop-color="#88545c"/></linearGradient><linearGradient id="win" x2="0" y2="1"><stop stop-color="#293b55"/><stop offset="1" stop-color="#6b8492"/></linearGradient></defs><rect width="300" height="336" fill="url(#wall)"/><rect x="14" y="12" width="272" height="216" rx="3" fill="none" stroke="#b48b6e" stroke-opacity=".55"/><path d="M0 228H300V336H0Z" fill="#aa826b"/><path d="M0 228L300 228M0 266H300M0 307H300M90 228L30 336M150 228V336M210 228L270 336" stroke="#77534e" stroke-opacity=".5"/><rect x="17" y="24" width="96" height="109" rx="3" fill="#d2b88a"/><rect x="23" y="30" width="84" height="97" fill="url(#win)"/><circle cx="87" cy="48" r="13" fill="#f2dbab"/><path d="M23 104L55 70L82 101L107 75V127H23Z" fill="#dce6e5"/><path d="M65 30V127M23 79H107" stroke="#d2b88a" stroke-width="4"/><g fill="#fff5df" opacity=".8"><circle cx="31" cy="43" r="1.8"/><circle cx="54" cy="63" r="1.4"/><circle cx="92" cy="90" r="1.4"/><circle cx="78" cy="37" r="1.3"/></g><rect x="184" y="89" width="99" height="130" rx="4" fill="#d9b48b"/><rect x="194" y="120" width="79" height="99" rx="8" fill="#3c2832"/><rect x="204" y="152" width="59" height="67" rx="12" fill="#5f3035"/><path d="M230 208Q207 190 227 171Q226 188 237 180Q247 171 240 158Q268 193 244 208Z" fill="#f5c46f"/><path d="M222 212L246 212M226 215L253 205" stroke="#956044" stroke-width="5"/><rect x="174" y="84" width="116" height="11" rx="2" fill="#edd3a9"/><g fill="#bc8f63"><rect x="195" y="57" width="13" height="28"/><rect x="250" y="64" width="14" height="21"/></g><g fill="#f5d28e"><ellipse cx="201" cy="53" rx="3" ry="7"/><ellipse cx="257" cy="60" rx="3" ry="7"/></g><path d="M145 42L111 100H127L93 150H111L77 210H213L179 150H197L163 100H179Z" fill="#385a4d"/><path d="M145 42L140 53L145 50L150 53Z" fill="#e5c68d"/><g fill="#d9b679"><circle cx="140" cy="83" r="5"/><circle cx="124" cy="129" r="5"/><circle cx="165" cy="120" r="5"/><circle cx="100" cy="182" r="5"/><circle cx="160" cy="174" r="5"/><circle cx="185" cy="193" r="5"/></g><path d="M116 105Q151 130 173 119M104 155Q145 185 193 166" stroke="#d5aa6e" fill="none" stroke-width="2"/><g fill="#b9777e"><rect x="89" y="204" width="35" height="31" rx="3"/><rect x="139" y="211" width="36" height="24" rx="3"/></g><g stroke="#e5c68d" stroke-width="3"><path d="M106 204V235M89 219H124M157 211V235M139 222H175"/></g><ellipse cx="151" cy="286" rx="104" ry="30" fill="#754353"/><ellipse cx="151" cy="286" rx="91" ry="23" fill="none" stroke="#c49b71" stroke-width="2"/><rect x="27" y="181" width="64" height="45" rx="8" fill="#c6a18b"/><rect x="23" y="210" width="73" height="18" rx="5" fill="#e0c3a3"/><rect x="30" y="228" width="7" height="19" fill="#6c4745"/><rect x="82" y="228" width="7" height="19" fill="#6c4745"/><ellipse cx="219" cy="260" rx="40" ry="18" fill="#ecd3a9"/><rect x="215" y="260" width="8" height="38" fill="#8d6053"/><g fill="#e7c58c"><circle cx="128" cy="31" r="2"/><circle cx="142" cy="22" r="2"/><circle cx="162" cy="31" r="2"/><circle cx="179" cy="22" r="2"/></g></svg>';const list=add(content,"div","find-list"),score=say("0 / 7 gefunden","note");let found=0;targets.forEach(([icon,name,x,y])=>{const tag=add(list,"span","",name);const b=btn(scene,icon,()=>{if(b.disabled)return;b.disabled=true;b.classList.add("found");tag.classList.add("found");score.textContent=(++found)+" / 7 gefunden";playChime("open");if(found===targets.length)done("Madame hat alle sieben Insider gefunden! ♡")},"winter-object");b.style.left=x+"%";b.style.top=y+"%";b.setAttribute("aria-label",name)});}
+function renderCapsule(d){const opening="2027-12-24";function exportCapsule(v){copyOrDownload("Unsere Zeitkapsel – 22.12.2026\nÖffnen am 24.12.2027\n\n"+d.questions.map((q,i)=>q+"\n"+v.answers[i]).join("\n\n")+"\n\nMadame & Knutschi ♡","Madame-Knutschi-Zeitkapsel-2027.txt")}function sealed(){content.replaceChildren();const v=saved.capsule;const card=add(content,"div","capsule-card");add(card,"div","duel-trophy","♡");add(card,"h3","","Unsere Zeitkapsel ist versiegelt");add(card,"p","","Wieder öffnen: 24. Dezember 2027.");const open=berlinDate()>=opening;if(open){d.questions.forEach((q,i)=>{add(card,"p","note",q);add(card,"p","",v.answers[i])})}else add(card,"p","note","Bis dahin bleiben die Antworten hier verborgen. Speichere zusätzlich die Textdatei an einem sicheren Ort; sie ist lesbar und nicht verschlüsselt.");btn(content,"Zeitkapsel herunterladen",()=>exportCapsule(v));btn(content,"Antworten bearbeiten",()=>edit(v.answers),"choice");done("Ein Geschenk für unser zukünftiges Ich. ♡")}function edit(values=[]){content.replaceChildren();const card=add(content,"div","capsule-card");add(card,"h3","","An unser zukünftiges Ich.");add(card,"p","","Madame & Knutschi – unsere Wünsche für das erste Ehejahr.");const fields=d.questions.map((q,i)=>{const label=add(card,"label","",q),a=add(label,"textarea");a.value=values[i]||"";a.placeholder="Unsere Gedanken …";return a});const b=btn(content,"Zeitkapsel versiegeln ♡",()=>{saved.capsule={answers:fields.map(a=>a.value.trim()),opening};save();sealed()});function update(){b.disabled=fields.some(a=>!a.value.trim())}fields.forEach(a=>a.oninput=update);update();say("Die Antworten bleiben auf diesem Gerät und werden nicht an GitHub gesendet.","note")}if(saved.capsule)sealed();else edit()}
+
 function renderGame(d){
+if(d.type==="matchquiz"){renderMatchQuiz(d);return}
+if(d.type==="hotel"){renderHotel(d);return}
+if(d.type==="escape"){renderEscape(d);return}
+if(d.type==="find"){renderWinterFind();return}
+if(d.type==="capsule"){renderCapsule(d);return}
 if(d.type==="ski"){renderSki();return}
 if(d.type==="raclette"){renderRaclette();return}
 if(d.type==="duel"){renderDuel();return}
 if(d.type==="friday"){let i=0;function summary(){content.replaceChildren();const t=add(content,"div","friday-ticket");add(t,"h3","","Unser perfekter Freitag");d.steps.forEach(step=>{const r=add(t,"div","ticketrow");add(r,"div","ticketicon",step.icon);const info=add(r,"div");add(info,"small","",step.label);add(info,"strong","",step.options[step.correct])});add(t,"p","signature","Dein Knutschi. ♡");say("So machen wir das heute!");done("Perfekter Freitag freigeschaltet! ♡")}function step(){content.replaceChildren();const q=d.steps[i];add(content,"div","gameprogress","MOMENT "+(i+1)+" VON "+d.steps.length);add(content,"div","friday-hero",q.icon);say(q.question);const feedback=add(content,"p","note","");let solved=false;const options=q.options.map((o,j)=>btn(content,o,()=>{if(solved)return;if(j===q.correct){solved=true;options.forEach(b=>b.disabled=true);options[j].classList.add("right");feedback.textContent="Ganz genau, Madame! ♡";btn(content,i===d.steps.length-1?"Unseren Freitag ansehen":"Weiter",()=>{i++;if(i===d.steps.length)summary();else step()})}else{options[j].classList.add("wrong");options[j].disabled=true;feedback.textContent="Das geht noch perfekter. 😉"}},"choice friday-option"));}if(saved.completed.includes(current))summary();else step();return}
-if(d.type==="magazine"){let page=0;function draw(){content.replaceChildren();const m=add(content,"article","magazine");const ed=add(m,"div","edition");add(ed,"span","","NIKOLAUS · EXKLUSIV");add(ed,"span","","06.12.2026");add(m,"div","masthead","MADAME");add(m,"div","edition","DAS MAGAZIN ÜBER MEINE LIEBLINGSFRAU");if(page===0){add(m,"div","coverart","♡");add(m,"h3","","Frau des Jahres 2026");add(m,"p","","Eine ganz besondere Nikolausausgabe: Coffee in the Making, kulinarische Highlights und ein exklusives Interview mit Knutschi.");add(m,"div","article-tag","HERAUSGEBER: KNUTSCHI")}else{const a=d.pages[page-1];add(m,"div","article-tag",a.tag);add(m,"h3","",a.headline);add(m,"p","",a.body);if(page===d.pages.length)add(m,"p","signature","Dein Knutschi. ♡")}say("Seite "+(page+1)+" von "+(d.pages.length+1),"note");const nav=add(content,"div","magazine-nav");const back=btn(nav,"← Zurück",()=>{page--;draw()},"choice");back.disabled=page===0;const next=btn(nav,page===0?"Aufschlagen →":page===d.pages.length?"Fertig ♡":"Weiter →",()=>{if(page<d.pages.length){page++;draw()}else{next.disabled=true;done("Frohen Nikolaus, Madame! ♡")}});};draw();return}
-if(d.type==="globe"){say("Tippe auf die Schneekugel und lass es schneien.");const g=add(content,"div","globe-wrap");g.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" role="img" aria-label="Schneekugel mit goldenem Herz und Winterwald"><defs><radialGradient id="glass"><stop stop-color="#f8e9d1" stop-opacity=".23"/><stop offset="1" stop-color="#f8e9d1" stop-opacity=".05"/></radialGradient><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#fff1ce"/><stop offset="1" stop-color="#bb8c51"/></linearGradient><clipPath id="snowclip"><circle cx="150" cy="116" r="103"/></clipPath></defs><circle cx="150" cy="116" r="104" fill="url(#glass)" stroke="#e5c68d" stroke-width="1.5"/><g clip-path="url(#snowclip)"><path d="M37 173 Q95 140 150 175 Q211 140 265 173V230H37Z" fill="#eee0d1"/><path d="M83 100l-20 38h12l-22 31h60l-22-31h12zM220 95l-20 40h12l-24 34h64l-24-34h12zM110 130l-15 26h8l-18 25h50l-18-25h8z" fill="#436557"/><path d="M150 144C133 132 118 116 118 101C118 77 142 76 150 93C158 76 182 77 182 101C182 116 167 132 150 144Z" fill="url(#metal)"/><g id="globeflakes"></g></g><path d="M66 207h168l14 35H52z" fill="url(#metal)"/><rect x="48" y="239" width="204" height="22" rx="8" fill="#ac7947"/><text x="150" y="231" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#591e2d">Madame &amp; Knutschi</text><path d="M73 80Q88 45 122 34" stroke="#fff5df" stroke-opacity=".5" stroke-width="4" stroke-linecap="round" fill="none"/></svg>';const snow=g.querySelector("#globeflakes");for(let j=0;j<52;j++){const c=document.createElementNS("http://www.w3.org/2000/svg","circle"),x=53+j*73%194,y=20+j*41%192;c.setAttribute("cx",x);c.setAttribute("cy",y);c.setAttribute("r",j%4===0?2:1.2);c.setAttribute("fill","#fff5e0");c.setAttribute("class","globe-flake");c.style.setProperty("--delay",(j%12*.065)+"s");snow.append(c)}let revealed=false;function shake(){g.classList.remove("swirling");void g.offsetWidth;g.classList.add("swirling");if(!revealed){revealed=true;const l=add(content,"div","letter");add(l,"p","globe-message",d.text);add(l,"p","signature","Dein Knutschi. ♡");done("Ein kleiner Moment für uns.")}}g.addEventListener("click",shake);btn(content,"Schnee wirbeln lassen ❄",shake);return}
+if(d.type==="magazine"){let page=0;function draw(){content.replaceChildren();const m=add(content,"article","magazine");const ed=add(m,"div","edition");add(ed,"span","","NIKOLAUS · EXKLUSIV");add(ed,"span","","06.12.2026");add(m,"div","masthead","MADAME");add(m,"div","edition","DAS MAGAZIN ÜBER MEINE LIEBLINGSFRAU");if(page===0){add(m,"div","coverart","♡");add(m,"h3","","Frau des Jahres 2026");add(m,"p","","Coffee in the Making · Puzzlesucht? · Ischgl · Exklusivinterview");add(m,"div","magazine-teasers","FRAU DES JAHRES ✧ SONDERAUSGABE");add(m,"div","article-tag","HERAUSGEBER: KNUTSCHI")}else{const a=d.pages[page-1];add(m,"div","article-tag",a.tag);add(m,"h3","",a.headline);add(m,"p","",a.body);if(page===d.pages.length)add(m,"p","signature","Dein Knutschi. ♡")}say("Seite "+(page+1)+" von "+(d.pages.length+1),"note");const nav=add(content,"div","magazine-nav");const back=btn(nav,"← Zurück",()=>{page--;draw()},"choice");back.disabled=page===0;const next=btn(nav,page===0?"Aufschlagen →":page===d.pages.length?"Fertig ♡":"Weiter →",()=>{if(page<d.pages.length){page++;draw()}else{next.disabled=true;done("Frohen Nikolaus, Madame! ♡")}});};draw();return}
+if(d.type==="globe"){say("Tippe auf die Schneekugel und lass es schneien.");const g=add(content,"div","globe-wrap");g.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" role="img" aria-label="Schneekugel mit goldenem Herz und Winterwald"><defs><radialGradient id="glass"><stop stop-color="#f8e9d1" stop-opacity=".23"/><stop offset="1" stop-color="#f8e9d1" stop-opacity=".05"/></radialGradient><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#fff1ce"/><stop offset="1" stop-color="#bb8c51"/></linearGradient><clipPath id="snowclip"><circle cx="150" cy="116" r="103"/></clipPath></defs><circle cx="150" cy="116" r="104" fill="url(#glass)" stroke="#e5c68d" stroke-width="1.5"/><g clip-path="url(#snowclip)"><path d="M37 173 Q95 140 150 175 Q211 140 265 173V230H37Z" fill="#eee0d1"/><path d="M83 100l-20 38h12l-22 31h60l-22-31h12zM220 95l-20 40h12l-24 34h64l-24-34h12zM110 130l-15 26h8l-18 25h50l-18-25h8z" fill="#436557"/><path d="M150 144C133 132 118 116 118 101C118 77 142 76 150 93C158 76 182 77 182 101C182 116 167 132 150 144Z" fill="url(#metal)"/><g id="globeflakes"></g></g><path d="M66 207h168l14 35H52z" fill="url(#metal)"/><rect x="48" y="239" width="204" height="22" rx="8" fill="#ac7947"/><text x="150" y="231" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#591e2d">Madame &amp; Knutschi</text><path d="M73 80Q88 45 122 34" stroke="#fff5df" stroke-opacity=".5" stroke-width="4" stroke-linecap="round" fill="none"/></svg>';const snow=g.querySelector("#globeflakes");for(let j=0;j<52;j++){const c=document.createElementNS("http://www.w3.org/2000/svg","circle"),x=53+j*73%194,y=20+j*41%192;c.setAttribute("cx",x);c.setAttribute("cy",y);c.setAttribute("r",j%4===0?2:1.2);c.setAttribute("fill","#fff5e0");c.setAttribute("class","globe-flake");c.style.setProperty("--delay",(j%12*.065)+"s");snow.append(c)}let revealed=false;function shake(){g.classList.remove("swirling");void g.offsetWidth;g.classList.add("swirling");if(!revealed){revealed=true;const l=add(content,"div","letter");add(l,"p","globe-message",d.text);add(l,"p","signature","Dein Knutschi. ♡");showMedia(d);done("Frohe Weihnachten, Madame! ♡")}}g.addEventListener("click",shake);btn(content,"Schnee wirbeln lassen ❄",shake);return}
 
 if(d.type==="letter"){showMedia(d);const l=add(content,"div","letter");add(l,"p","",d.text);add(l,"p","signature","Dein Knutschi. ♡");return}
 if(d.type==="gift"){const g=add(content,"div","giftcard");add(g,"div","","✧  DEIN KNUTSCHI  ✧");add(g,"strong","",d.prize);add(g,"p","",d.text);showMedia(d);return}
@@ -160,15 +498,16 @@ if(d.type==="hearts"){say("Tippe auf die Herzen und entdecke, was dahinter steck
 if(d.type==="puzzle"){say("Tippe nacheinander auf zwei Teile, um sie zu tauschen.");const order=[0,1,2,3,4,5,6,7,8];let a=shuffled(order),selected=-1;if(a.every((v,i)=>v===i))[a[0],a[1]]=[a[1],a[0]];const b=add(content,"div","board");b.style.gridTemplateColumns="repeat(3,1fr)";const symbols=["✦","❄","✧","♡","♥","♡","✧","❄","✦"];const image=d.photo||"data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#f8e9d1"/><stop offset="1" stop-color="#b47b78"/></linearGradient></defs><rect width="300" height="300" fill="url(#g)"/><path d="M150 245 C35 164 35 100 89 83 Q128 68 150 113 Q172 68 211 83 C265 100 265 164 150 245Z" fill="#67283b"/><g fill="#fff5dc"><text x="30" y="52" font-size="26">✦</text><text x="230" y="55" font-size="30">✧</text><text x="45" y="270" font-size="19">✧</text><text x="254" y="250" font-size="25">✦</text></g></svg>');const preview=add(content,"img","puzzlepreview");preview.src=image;preview.alt="Vorlage für das Puzzle";let finished=false;function draw(){b.replaceChildren();a.forEach((v,i)=>{const t=btn(b,"",()=>{if(finished)return;if(selected===-1)selected=i;else{[a[selected],a[i]]=[a[i],a[selected]];selected=-1}draw();if(a.every((v,i)=>v===i)){finished=true;done(d.text)}},"tile"+(selected===i?" selected":""));t.setAttribute("aria-label","Puzzleteil "+(i+1));t.style.backgroundImage='url("'+image+'")';t.style.backgroundSize="300% 300%";t.style.backgroundPosition=(v%3*50)+"% "+Math.floor(v/3)*50+"%"})}draw();btn(content,"Lösung ansehen",()=>{if(finished)return;a=[...order];selected=-1;finished=true;draw();done(d.text)},"choice");return}
 if(d.type==="word"){const word=d.word.toUpperCase(),len=word.length;let tries=0,over=false;say(d.hint);const board=add(content,"div");const rows=[];for(let i=0;i<6;i++){const r=add(board,"div","rowguess");r.style.gridTemplateColumns="repeat("+len+",1fr)";rows.push(Array.from({length:len},()=>add(r,"div","lettertile","")))}const inp=add(content,"input");inp.placeholder=len+" Buchstaben";inp.maxLength=len;inp.autocomplete="off";inp.setAttribute("aria-label","Dein Wort");const msg=say("","note");const submit=()=>{if(over)return;const s=inp.value.trim().toUpperCase();if(s.length!==len||!/^[A-ZÄÖÜ]+$/.test(s)){msg.textContent="Bitte genau "+len+" Buchstaben eingeben.";return}let remaining=word.split(""),marks=Array(len).fill("absent");for(let i=0;i<len;i++)if(s[i]===word[i]){marks[i]="correct";remaining[i]=null}for(let i=0;i<len;i++)if(marks[i]!=="correct"&&remaining.includes(s[i])){marks[i]="present";remaining[remaining.indexOf(s[i])]=null}rows[tries].forEach((t,i)=>{t.textContent=s[i];t.classList.add(marks[i])});tries++;inp.value="";msg.textContent="";if(s===word||tries===6){over=true;inp.disabled=true;submitBtn.disabled=true;done(s===word?"Richtig! ♡":"Das gesuchte Wort war "+word+".")}};const submitBtn=btn(content,"Raten",submit);inp.onkeydown=e=>{if(e.key==="Enter")submit()};const keys=add(content,"div","keygrid");"ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ".split("").concat(["⌫"]).forEach(k=>btn(keys,k,()=>{if(over)return;inp.value=k==="⌫"?inp.value.slice(0,-1):(inp.value+k).slice(0,len)},""));return}
 if(d.type==="scratch"){say(d.text);const box=add(content,"div","scratch");add(box,"span","",d.prize);const cv=add(box,"canvas");const ctx=cv.getContext("2d");cv.width=620;cv.height=300;const gr=ctx.createLinearGradient(0,0,620,300);gr.addColorStop(0,"#a77939");gr.addColorStop(.5,"#f1d99c");gr.addColorStop(1,"#b48743");ctx.fillStyle=gr;ctx.fillRect(0,0,620,300);ctx.fillStyle="#593426";ctx.font="34px Georgia";ctx.textAlign="center";ctx.fillText("Hier rubbeln ✧",310,160);let down=false,last=null;function point(e){const r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]}function rub(e){if(!down)return;const p=point(e);ctx.globalCompositeOperation="destination-out";ctx.lineWidth=56;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(...(last||p));ctx.lineTo(p[0]+.01,p[1]);ctx.stroke();last=p}cv.onpointerdown=e=>{down=true;cv.setPointerCapture(e.pointerId);rub(e)};cv.onpointermove=rub;let revealed=false;const reveal=()=>{if(revealed)return;revealed=true;cv.remove();done("Eine kleine Überraschung für dich! ♡")};cv.onpointerup=cv.onpointercancel=()=>{down=false;last=null;const pixels=ctx.getImageData(0,0,620,300).data;let empty=0,total=0;for(let i=3;i<pixels.length;i+=40){total++;if(pixels[i]===0)empty++}if(empty/total>.55)reveal()};btn(content,"Ganz aufdecken",reveal);return}
-if(d.type==="memory"){say("Finde alle sechs Paare.");const values=d.photos.length===6?d.photos:["❄","♥","✦","🎄","🎁","🕯"],cards=shuffled([...values,...values]);const b=add(content,"div","board");b.style.gridTemplateColumns="repeat(4,1fr)";let first=-1,busy=false,matches=0,moves=0,timer;const score=say("0 Züge","note");const tiles=cards.map((v,i)=>btn(b,"✧",()=>{if(busy||i===first||tiles[i].classList.contains("matched"))return;flip(i);if(first===-1){first=i;return}moves++;score.textContent=moves+" Züge";const j=first;first=-1;if(cards[j]===v){[j,i].forEach(k=>tiles[k].classList.add("matched"));if(++matches===values.length){saved.best.memory=Math.min(saved.best.memory||Infinity,moves);save();done("Alle Paare gefunden! "+moves+" Züge · Bestleistung: "+saved.best.memory+" ♡")}}else{busy=true;timer=setTimeout(()=>{[j,i].forEach(k=>tiles[k].textContent="✧");busy=false},700)}},"tile"));function flip(i){tiles[i].replaceChildren();if(d.photos.length===6){const im=add(tiles[i],"img");im.src=cards[i];im.alt="Foto"}else tiles[i].textContent=cards[i]}cleanup=()=>clearTimeout(timer);return}
-if(d.type==="quiz"||d.type==="riddles"){let i=0,answers=[];function next(){content.replaceChildren();if(i===d.questions.length){if(d.type==="quiz"){answers.forEach((v,j)=>say((j+1)+". "+d.questions[j].q+" — "+v,"note"))}done(d.type==="quiz"?"Jetzt bin ich neugierig auf deine Antworten! ♡":"Alle Rätsel gelöst! ♡");return}const q=d.questions[i];say("Frage "+(i+1)+" von "+d.questions.length,"note");say(q.q);if(d.type==="quiz"){q.a.forEach(v=>btn(content,v,()=>{answers.push(v);i++;next()},"choice"))}else{const input=add(content,"input");input.placeholder="Deine Antwort";const feedback=say("","note");const check=()=>{if(input.value.trim().toUpperCase()===q.a){i++;next()}else feedback.textContent="Noch nicht ganz. Tipp: "+q.a.length+" Buchstaben."};btn(content,"Prüfen",check);input.onkeydown=e=>{if(e.key==="Enter")check()};const hint=btn(content,"Auflösung anzeigen",()=>{hint.disabled=true;feedback.textContent=q.a;const go=btn(content,"Weiter",()=>{go.disabled=true;i++;next()})},"choice")}}next();return}
+if(d.type==="memory"){say("Finde alle sechs Paare.");const values=d.photos.length===6?d.photos:d.pairs?d.pairs.map(v=>v[0]):["❄","♥","✦","🎄","🎁","🕯"],cards=shuffled([...values,...values]);const b=add(content,"div","board");b.style.gridTemplateColumns="repeat(4,1fr)";let first=-1,busy=false,matches=0,moves=0,timer;const score=say("0 Züge","note");const tiles=cards.map((v,i)=>btn(b,"✧",()=>{if(busy||i===first||tiles[i].classList.contains("matched"))return;flip(i);if(first===-1){first=i;return}moves++;score.textContent=moves+" Züge";const j=first;first=-1;if(cards[j]===v){[j,i].forEach(k=>tiles[k].classList.add("matched"));if(++matches===values.length){saved.best.memory=Math.min(saved.best.memory||Infinity,moves);save();done("Alle Paare gefunden! "+moves+" Züge · Bestleistung: "+saved.best.memory+" ♡")}}else{busy=true;timer=setTimeout(()=>{[j,i].forEach(k=>tiles[k].textContent="✧");busy=false},700)}},"tile"));function flip(i){tiles[i].replaceChildren();if(d.photos.length===6){const im=add(tiles[i],"img");im.src=cards[i];im.alt="Foto"}else if(d.pairs){add(tiles[i],"span","memory-icon",cards[i]);add(tiles[i],"small","memory-label",d.pairs.find(v=>v[0]===cards[i])?.[1]||"")}else tiles[i].textContent=cards[i]}cleanup=()=>clearTimeout(timer);return}
+if(d.type==="quiz"||d.type==="riddles"){let i=0,answers=[];function next(){content.replaceChildren();if(i===d.questions.length){if(d.type==="quiz"){answers.forEach((v,j)=>say((j+1)+". "+d.questions[j].q+" — "+v,"note"))}done(d.type==="quiz"?"Jetzt bin ich neugierig auf deine Antworten! ♡":"Alle Rätsel gelöst! ♡");return}const q=d.questions[i];say("Frage "+(i+1)+" von "+d.questions.length,"note");say(q.q);if(d.type==="quiz"){q.a.forEach(v=>btn(content,v,()=>{answers.push(v);i++;next()},"choice"))}else{const input=add(content,"input");input.placeholder="Deine Antwort";const feedback=say("","note");let answered=false;const check=()=>{if(answered)return;if(input.value.trim().toUpperCase()===q.a){answered=true;i++;next()}else feedback.textContent="Noch nicht ganz. Tipp: "+q.a.length+" Buchstaben."};btn(content,"Prüfen",check);input.onkeydown=e=>{if(e.key==="Enter")check()};const hint=btn(content,"Auflösung anzeigen",()=>{hint.disabled=true;feedback.textContent=q.a;const go=btn(content,"Weiter",()=>{if(answered)return;answered=true;go.disabled=true;i++;next()})},"choice")}}next();return}
 if(d.type==="safe"){say(d.hint);const input=add(content,"input");input.inputMode="numeric";input.maxLength=d.code.length;input.placeholder="• • • •";const feedback=say("","note");const check=()=>{if(input.value===d.code){content.replaceChildren();const l=add(content,"div","letter");add(l,"p","",d.text);done("Tresor geöffnet! ♡")}else feedback.textContent="Noch nicht der richtige Code."};btn(content,"Tresor öffnen",check);input.onkeydown=e=>{if(e.key==="Enter")check()};return}
 if(d.type==="timeline"){say("Sortiere die Ereignisse mit den Pfeilen: vom wichtigsten (oben) bis zum weniger wichtigen (unten).");let a=shuffled(d.items);if(a.every((v,i)=>v===d.items[i]))a.push(a.shift());const list=add(content,"div");function draw(){list.replaceChildren();a.forEach((v,i)=>{const r=add(list,"div","timelineitem");add(r,"span","",v);[-1,1].forEach(delta=>{const b=btn(r,delta<0?"↑":"↓",()=>{[a[i],a[i+delta]]=[a[i+delta],a[i]];draw()},"");b.disabled=i+delta<0||i+delta>=a.length;b.setAttribute("aria-label",v+(delta<0?" nach oben":" nach unten"))})})}draw();const feedback=say("","note");btn(content,"Reihenfolge prüfen",()=>{if(a.every((v,i)=>v===d.items[i])){feedback.textContent="";done("Richtig! ♡")}else feedback.textContent="Fast! Versuch es noch einmal."});return}
-if(d.type==="wheel"){say("Dreh das Rad. Das gewonnene Date geht auf mich!");const wrap=add(content,"div","wheelwrap"),wheel=add(wrap,"div","wheel");const colors=["#884451","#ad8754","#3d6557","#a66672","#88643e","#59645b"];const n=d.prizes.length,step=360/n;wheel.style.background="conic-gradient("+d.prizes.map((_,i)=>colors[i%colors.length]+" "+(i*step)+"deg "+((i+1)*step)+"deg").join(",")+")";d.prizes.forEach((v,i)=>{const s=add(wheel,"span","",v);s.style.transform="translateY(-50%) rotate("+((i+.5)*step-90)+"deg)"});const result=say("","success");let timer;const spin=btn(content,"Drehen",()=>{spin.disabled=true;const i=Math.floor(Math.random()*n);saved.wheel[current]=i;save();wheel.style.transform="rotate("+(1800+360-(i+.5)*step)+"deg)";timer=setTimeout(()=>{result.textContent="Dein Date: "+d.prizes[i];completeDay()},2900)});if(Number.isInteger(saved.wheel[current])){const i=saved.wheel[current];wheel.style.transition="none";wheel.style.transform="rotate("+(360-(i+.5)*step)+"deg)";spin.disabled=true;result.textContent="Dein Date: "+d.prizes[i]}cleanup=()=>clearTimeout(timer);return}
+if(d.type==="wheel"){say("Dreh das Rad. Das gewonnene Date geht auf mich!");const wrap=add(content,"div","wheelwrap"),wheel=add(wrap,"div","wheel");const colors=["#884451","#ad8754","#3d6557","#a66672","#88643e","#59645b"];const n=d.prizes.length,step=360/n;wheel.style.background="conic-gradient("+d.prizes.map((_,i)=>colors[i%colors.length]+" "+(i*step)+"deg "+((i+1)*step)+"deg").join(",")+")";d.prizes.forEach((v,i)=>{const s=add(wheel,"span","",d.labels?.[i]||v);s.style.transform="translateY(-50%) rotate("+((i+.5)*step-90)+"deg)"});const result=say("","success");let timer;const spin=btn(content,"Drehen",()=>{spin.disabled=true;const i=Math.floor(Math.random()*n);saved.wheel[current]=i;setVoucher("date",d.prizes[i],"Unsere besondere Date-Lotterie – gemeinsam einen Termin finden.");save();wheel.style.transform="rotate("+(1800+360-(i+.5)*step)+"deg)";timer=setTimeout(()=>{result.textContent="Dein Date: "+d.prizes[i];completeDay()},2900)});if(Number.isInteger(saved.wheel[current])){const i=saved.wheel[current];wheel.style.transition="none";wheel.style.transform="rotate("+(360-(i+.5)*step)+"deg)";spin.disabled=true;result.textContent="Dein Date: "+d.prizes[i];setVoucher("date",d.prizes[i],"Unsere besondere Date-Lotterie – gemeinsam einen Termin finden.");completeDay()}cleanup=()=>clearTimeout(timer);return}
 if(d.type==="hidden"){say("Finde die sieben kleinen Herzen in der Winterlandschaft.");const s=add(content,"div","scene");[[12,20,"☾"],[75,15,"✦"],[15,70,"🌲"],[43,67,"🏠"],[83,72,"🌲"],[65,85,"⛄"],[25,90,"❄"],[45,25,"✧"]].forEach(([x,y,t])=>{const e=add(s,"span","decor",t);e.style.left=x+"%";e.style.top=y+"%"});let found=0;const score=say("0 / 7 gefunden","note");[[16,13],[60,17],[89,30],[29,45],[55,59],[12,83],[84,88]].forEach(([x,y],i)=>{const b=btn(s,"♥",()=>{if(b.disabled)return;b.disabled=true;b.classList.add("found");score.textContent=++found+" / 7 gefunden";if(found===7)done("Alle Herzen gefunden!")},"hiddenheart");b.style.left=x+"%";b.style.top=y+"%";b.setAttribute("aria-label","Verstecktes Herz "+(i+1))});return}
 if(d.type==="catch"){say("Fange in 20 Sekunden so viele Schneeflocken wie möglich.");const field=add(content,"div","catchfield"),score=say("20 Sekunden · 0 Punkte","note");let interval,clock,timers=[],points=0,time=20;const stop=()=>{clearInterval(interval);clearInterval(clock);timers.forEach(clearTimeout);field.replaceChildren()};const start=btn(content,"Spiel starten",()=>{stop();points=0;time=20;start.disabled=true;score.textContent="20 Sekunden · 0 Punkte";function spawn(){const b=btn(field,"❄",()=>{if(!b.isConnected)return;points++;b.remove();score.textContent=time+" Sekunden · "+points+" Punkte"},"flake");b.style.left=Math.random()*78+"%";b.setAttribute("aria-label","Schneeflocke fangen");timers.push(setTimeout(()=>b.remove(),2300))}spawn();interval=setInterval(spawn,550);clock=setInterval(()=>{time--;score.textContent=time+" Sekunden · "+points+" Punkte";if(time===0){stop();start.disabled=false;start.textContent="Noch einmal";saved.best.catch=Math.max(saved.best.catch||0,points);save();score.textContent="Geschafft! "+points+" Punkte · Rekord: "+saved.best.catch;done("Winterzauber geschafft! ♡")}},1000)});cleanup=stop;return}
 }
 $("#preview").hidden=!PREVIEW;
+if(PREVIEW){const p=$("#previewDay");for(let i=1;i<=24;i++){const o=add(p,"option","",i+". Dezember");o.value=String(i)}p.onchange=()=>{simulatedDay=p.value==="all"?null:Number(p.value);if(modal.open)modal.close();renderDoors()}}$("#voucherButton").onclick=showVouchers;$("#soundButton").onclick=()=>{saved.sound=!saved.sound;save();updateToolbar();if(saved.sound)playChime("open")};$("#musicButton").onclick=()=>{saved.music=!saved.music;save();updateToolbar();if(saved.music)startMusic();else stopMusic()};$("#gateForm").addEventListener("submit",()=>{if(accessValid()&&saved.music)startMusic()});
 for(let i=0;i<25;i++){const s=add($("#snow"),"i");s.style.left=(i*37.17%100)+"%";s.style.width=s.style.height=(1+i%3)+"px";s.style.animationDuration=(12+i%13)+"s";s.style.animationDelay=(-i*2.7)+"s"}
 showAccess();setInterval(()=>{if(checkAccess())renderDoors()},15000);document.addEventListener("visibilitychange",()=>{if(!document.hidden&&checkAccess())renderDoors()});window.addEventListener("pageshow",checkAccess);window.addEventListener("focus",checkAccess);
 </script></body></html>
