@@ -598,7 +598,6 @@ if(saved.results.quiz!==undefined)stats.push(["Knutschi-Quiz",saved.results.quiz
 const grid=add(card,"div","recap-grid");stats.forEach(([k,v])=>{const cell=add(grid,"div","recap-stat");add(cell,"strong","",v);add(cell,"small","",k)});
 if(saved.results.suite)add(card,"p","note","Madames Traum-Suite: "+saved.results.suite.join(" · "));if(saved.results.raclette)add(card,"p","note","Madames Signature-Pfännchen: "+saved.results.raclette.join(", "));const list=add(card,"div","recap-list");DAYS.forEach((d,i)=>{if(saved.opened.includes(i+1)){const l=add(list,"div");add(l,"span","",String(i+1).padStart(2,"0"));add(l,"span","",d.title)}});
 add(card,"p","","24 kleine Momente. Und unsere Geschichte geht weiter.");add(card,"p","signature","Dein Knutschi. ♡");
-btn(content,"Erinnerung herunterladen",()=>copyOrDownload("Unser Dezember 2026 – Madame & Knutschi\n\n"+stats.map(x=>x[0]+": "+x[1]).join("\n")+"\n\n"+DAYS.filter((_,i)=>saved.opened.includes(i+1)).map(d=>d.title).join("\n")+"\n\nDein Knutschi. ♡","Unser-Advent-2026.txt"));
 }
 function renderHomeMode(){
 const n=nowDay(),after=weddingMode(),home=$("#weddingHome"),advent=$("#adventView"),recap=$("#recapEntry");
