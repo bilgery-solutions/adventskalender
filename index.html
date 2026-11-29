@@ -17,11 +17,11 @@ dialog{border:none;background:var(--cream);color:var(--ink);padding:0;width:min(
 </style>
 </head>
 <body><div class="snow" aria-hidden="true" id="snow"></div>
-<section class="gate" id="gate" aria-labelledby="gateTitle"><div class="gate-inner"><div class="gate-emblem" aria-hidden="true">♡</div><div class="eyebrow">Eine kleine Überraschung</div><h2 id="gateTitle">Für wen ist dieser<br>Adventskalender?</h2><p>Nur ein ganz besonderer Mensch kennt die richtige Antwort.</p><form id="gateForm"><input id="gateAnswer" type="password" placeholder="Deine Antwort" aria-label="Deine Antwort" autocomplete="off" autocapitalize="off" spellcheck="false" required><button class="primary" type="submit">Hereinspaziert ✧</button><div class="gate-message" id="gateMessage" role="status" aria-live="polite"></div></form><div class="gate-signature">MIT GANZ VIEL LIEBE</div></div></section>
+<section class="gate" id="gate" aria-labelledby="gateTitle"><div class="gate-inner"><div class="gate-emblem" aria-hidden="true">♡</div><div class="eyebrow">Eine kleine Überraschung</div><h2 id="gateTitle">Für wen ist dieser<br>Adventskalender?</h2><p>Nur ein Mensch kennt die richtige Antwort.</p><form id="gateForm"><input id="gateAnswer" type="password" placeholder="Deine Antwort" aria-label="Deine Antwort" autocomplete="off" autocapitalize="off" spellcheck="false" required><button class="primary" type="submit">Hereinspaziert ✧</button><div class="gate-message" id="gateMessage" role="status" aria-live="polite"></div></form><div class="gate-signature">MIT GANZ VIEL LIEBE</div></div></section>
 <main id="calendar" hidden><div id="preview" class="preview" hidden>Vorschau · alle Türchen offen · kein Fortschritt gespeichert</div>
 <header><div class="ornament" aria-hidden="true">· ✧ ·</div><div class="eyebrow">Advent · 2026</div><h1>24 kleine Momente<br><em>für uns.</em></h1><p>Ein bisschen Magie, ein bisschen Spiel<br>und ganz viel Liebe.</p><p class="welcome">Schön, dass du da bist, Madame.</p></header>
 <div class="status"><span id="status"></span><div class="track"><span id="progress"></span></div></div><div class="doors" id="doors" aria-label="Adventskalender"></div>
-<section class="secretpanel" id="secretPanel" hidden aria-label="Geheime Überraschung"></section><div class="footer"><b>♡</b>Mit ganz viel Liebe. Nur für dich.<br><button class="lock-again" id="lockAgain" type="button">Kalender sperren</button></div></main>
+<section class="secretpanel" id="secretPanel" hidden aria-label="Geheime Überraschung"></section><div class="footer"><b>♡</b>Mit ganz viel Liebe. Nur für dich.</div></main>
 <dialog id="modal" aria-labelledby="doorTitle"><div class="sheet"><button class="close" id="close" aria-label="Schließen">×</button><div class="daylabel" id="daylabel"></div><h2 id="doorTitle"></h2><div id="content"></div></div></dialog>
 <script>
 // INHALTE: Hier die Entwürfe personalisieren. Keine privaten Daten im öffentlichen Repo.
@@ -63,7 +63,7 @@ function accessValid(){return unlocked&&accessDate===berlinDate()}
 function checkAccess(){if(unlocked&&!accessValid()){unlocked=false;accessDate="";if(modal.open)modal.close();showAccess();window.scrollTo(0,0)}return accessValid()}
 function showAccess(){ $("#gate").hidden=unlocked;$("#calendar").hidden=!unlocked;if(unlocked)renderDoors(); }
 $("#gateForm").addEventListener("submit",e=>{e.preventDefault();const a=$("#gateAnswer");if(a.value.trim().toLocaleLowerCase("de-DE")==="madame"){unlocked=true;accessDate=berlinDate();a.value="";$("#gateMessage").textContent="";showAccess();window.scrollTo(0,0)}else{$("#gateMessage").textContent="Noch nicht ganz, mein Schatz. Versuch es noch einmal. ♡";a.select()}});
-$("#lockAgain").onclick=()=>{unlocked=false;accessDate="";if(modal.open)modal.close();showAccess();window.scrollTo(0,0)};
+
 try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&Array.isArray(x.opened))saved={opened:x.opened,wheel:x.wheel||{},completed:Array.isArray(x.completed)?x.completed:[],letters:x.letters||{},bonus:!!x.bonus,best:x.best||{}}}catch{}
 if(PREVIEW)saved={opened:[],wheel:{},completed:[],letters:{},bonus:false,best:{}};
 function save(){if(!PREVIEW)try{localStorage.setItem(KEY,JSON.stringify(saved))}catch{}}
