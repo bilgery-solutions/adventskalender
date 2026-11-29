@@ -159,6 +159,9 @@ dialog[open]{animation:modalCenter .22s ease-out}@keyframes modalCenter{from{opa
 @media(prefers-reduced-motion:no-preference){.wedding-home-card,.recap-card,.suite-illustrated,.escape-room{animation:contentIn .28s ease-out}.home-button,.recap-button,.word-key,.suite-choice{transition:background-color .15s,transform .15s}.home-button:active,.recap-button:active,.word-key:active,.suite-choice:active{transform:scale(.97)}}
 
 /* The initial reveal has a single primary action; keep the close button in the actual activity. */
+/* Safari may focus the dialog itself when the first popup has no close button. */
+dialog:focus,dialog:focus-visible{outline:none}
+
 .intro-popup .sheet-top{padding-inline:17px}.intro-popup .sheet-top h2{margin-inline:0}
 
 /* Prevent scroll chaining and preserve the calendar's exact scroll position. */
